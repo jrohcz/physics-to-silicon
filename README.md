@@ -58,8 +58,9 @@ The repository preserves every positive result, mathematical certificate, hardwa
 - **[`14-state-geometry/`](14-state-geometry/README.md)** — 15 proofs and physical models beyond binary cells (9-line & 10-ternary-line bounds with C++17-verified RUP certificates, 5-circle clock theorem, non-planar single-particle genus `g >= 179`, Kramers/first-passage & 3rd-harmonic potential shaping, 142x3 routed netlists, 8 offline HTML labs, and 17-page illustrated vector report [`experiment-14.pdf`](14-state-geometry/experiment-14.pdf)).
 - **[`16-prime-pusobeni/`](16-prime-pusobeni/README.md)** — Direct physical actuation without sensors or rounding: passive boundary invisibility, force-cancellation fragility vs. potential barriers ([`JAMKA.md`](16-prime-pusobeni/JAMKA.md)), and fixed-capacity single-level threshold actuation ([`KAPACITA.md`](16-prime-pusobeni/KAPACITA.md), [`tah.html`](16-prime-pusobeni/tah.html)).
 
-### IV. Zero-OS x86-64 AVX AI, Gigabit Ethernet & Cross-Architecture Continuation (`Lenovo M92p` + Apple Silicon)
+### IV. Zero-OS x86-64 AVX AI, L3 Cortical Paging, On-Chip RUP Gate & Cross-Architecture Continuation (`Lenovo M92p` + Dual MCU + Apple Silicon)
 - **[`15-zero-os-x86-datacenter/`](15-zero-os-x86-datacenter/README.md)** ([česky `README.cs.md`](15-zero-os-x86-datacenter/README.cs.md)) — Bare-metal Long Mode + AVX1 + hardware RAPL energy X-ray (`15A`), 24.7 KiB AMT-safe Intel 82579LM Gigabit Ethernet compute node with `0.5 us` server handling (`15B`), and 37.6 KiB bare-metal **7.88M BitNet b1.58 LLM server** (`2.16 MiB` in `atg-radix` 5t/B inside `3 MiB` L3 cache) streaming exact stories at **`838.7 tok/s` over 1GbE** (`11.45 mJ/tok`, `593/593` token match, `15C`).
+- **[`17-cortical-rup-silicon/`](17-cortical-rup-silicon/README.md)** ([česky `README.cs.md`](17-cortical-rup-silicon/README.cs.md)) — **52.4 KiB Zero-OS 3-Chip Organism** combining (1) a **64-column (`504.3M`-parameter, `141 MiB` DDR3) L3-paged `atg-radix` BitNet cortical bank** paged into the `3 MiB` L3 cache via AVX-256 (`2.204 MiB` active column, `593/593` golden tokens preserved across multi-slot swaps) and benchmarked against cold-DDR3 thrashing, with (2) an **on-chip Ring-0 RV32I symbolic bit-blaster + 2-watched-literal RUP UNSAT proof verifier** (`zero Z3` in TCB, proving full $2^{128}$ 32-bit safety, ESP32-C3 `sw+trap` PMP-bypass immunity, and exact multiset sorting) gating live execution on **ESP32-C3** (`160 MHz` U-mode PMP) and live telemetry on **ESP8266EX** (`128x64` SSD1306 OLED).
 - **[`18-time-in-registers/`](18-time-in-registers/README.md)** ([česky `README.cs.md`](18-time-in-registers/README.cs.md)) — Cross-architecture `192 B` continuation (`arm64` <-> zero-OS `x86-64`, `175/175` tokens verbatim, `4,096x` smaller than live KV cache) and time-in-registers AVX prefill (`2.74x` on-chip speedup, `-64%` RAPL package energy, `169.44 -> 49.29 ms` wire wait at 128 IDs, `712,458,240` exact KV bytes verified).
 
 ---
@@ -88,7 +89,10 @@ python3 audit/2026-12-15/verify.py
 # 6. Direct physical actuation rational bounds & 81,536 occupancy checks (Experiment 16)
 (cd 16-prime-pusobeni && python3 -B meze.py && python3 -B kapacita.py)
 
-# 7. Cross-architecture portable continuation & time-in-registers prefill audit (Experiment 18)
+# 7. 52.4 KiB Zero-OS L3-paged 504M cortical bank + C99 RV32I RUP proof gate & red-team suite (Experiment 17)
+(cd 17-cortical-rup-silicon && shasum -a 256 -c SHA256SUMS && python3 -B scripts/run_3chip_organism.py --offline)
+
+# 8. Cross-architecture portable continuation & time-in-registers prefill audit (Experiment 18)
 (cd 18-time-in-registers && shasum -a 256 -c MANIFEST.sha256 && python3 -B verify.py && python3 -B build.py --host-only && python3 -B verify.py --host)
 ```
 
