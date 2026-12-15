@@ -46,7 +46,7 @@ U `atg-radix` je 5 ternárních vah `{-1, 0, +1}` sbaleno do jediného bajtu (`3
 - **Peak 512×512 AVX GEMM (`TEST C`, 1 jádro):** `21,72 GFLOPS` (`7,49 FLOP/takt @ 2 900 MHz`), `10,51 W`, `483,81 pJ/FLOP`.
 - **4vrstvý Transformer (`d = 512, d_ff = 1536`, `10,49M` parametrů) × 200 tokenů (`TEST D`):**
   - `FP32` AVX-256 (`40 960 KiB`, DDR3): `357,15 tok/s` | `33,601 mJ/tok` (`12,00 W`) | `med = 2 807 µs`, `max = 2 820 µs`.
-  - **`atg-radix` 5t/B (`2 072 KiB` — celý model sedí v 3 MiB L3!):** **`837,39 tok/s`** (2,34×) | **`11,470 mJ/tok`** (2,93× méně, Core `8,936 mJ/tok`, `9,60 W`) | steady-state `med = 1 199 µs`, `p99 = 1 201 µs`, `max = 1 202 µs` (**rozptyl 3 µs = 0,25 %** přes 200 tokenů; `min = 1 129 µs` je první token s prázdnou KV-cache).
+  - **`atg-radix` 5t/B (`2 072 KiB` — celý model sedí v 3 MiB L3!):** **`837,39 tok/s`** (2,34×) | **`11,470 mJ/tok`** (2,93× méně, Core `8,936 mJ/tok`, `9,60 W`) | steady-state `med = 1 199 µs`, `p99 = 1 201 µs`, `max = 1 202 µs` (**rozptyl 3 µs = 0,25 %** přes 200 tokenů; `min = 1 129 µs` je první token s prázdnou KV-cache). *(Pozn.: v archivovaném výpisu `exp1_zero_os_ai.txt` vytiskl pevný prefix `"0."` vážený rozdíl kontrolního součtu `10,000` z váhy `131 328` jako `0.10000`, tj. skutečný průměrný drift na prvek z float neasociativity po 4 800 GEMV je `~7,6 × 10⁻⁵`; výpis v `zero_os_ai.c` je opraven na `put_fix3`.)*
 
 ---
 
@@ -113,6 +113,12 @@ Ukázka syrového výstupu generovaného živě na holém i5-3470T bez OS:
 ---
 
 ## Reprodukce buildu a spuštění
+
+Offline verifikace natrénovaného modelu `M92P_BITNET_V1` a freestanding C enginu ze `zero_os_llm.c` na libovolném počítači (bez M92p a bez externích Python knihoven — ověří `CRC32 = 0x2a9820a4` a všech `593/593` golden tokenů):
+
+```bash
+python3 scripts/verify_offline_15c.py
+```
 
 Build všech tří Zero-OS obrazů (bez potřeby M92p):
 

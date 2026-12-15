@@ -4,7 +4,7 @@
 
 An eight-slot recurring agenda needs **exactly eight binary state bits**. Limit every event to changing at most one stored bit and the answer becomes **exactly eleven**. This counts all persistent internal binary state at event boundaries, including hidden state. A separate time register is one solution. The proof does not mandate a register layout.
 
-This test follows the question in [00-physics-map](https://github.com/jrohcz/lets-break-computer-science/tree/7ca00beb8f07c615891bb996c25e5de690eab84a/00-physics-map). Which parts of the design can we derive from external behavior? The experiment involves no CPU or instructions in the implemented data path. We used Python, Verilog and conventional design tools to find, describe and verify the devices. This is a finite design study. It makes no claim to historical priority.
+This test follows the question in [00-physics-map](../00-physics-map/README.md). Which parts of the design can we derive from external behavior? The experiment involves no CPU or instructions in the implemented data path. We used Python, Verilog and conventional design tools to find, describe and verify the devices. This is a finite design study. It makes no claim to historical priority.
 
 ## What the observer gets
 

@@ -21,7 +21,7 @@ else
     python3 cells.py
 fi
 python3 sweep.py "$@"
-for stage in geometry five line_theorem circle_bound rigidity substance settle envelope wave wavefront short_axes relief_logic check_logic check_local check_focus ring junction junction_logic ember_eval \
+for stage in geometry five line_theorem circle_bound rigidity substance settle envelope wave wavefront short_axes ternary relief_logic check_logic check_local check_focus ring junction junction_logic ember_eval \
              channel physics billing challenges stress hard_limits aliases \
              local_cost frontiers capture elastic passage strict duel focus_cost best_focus demand \
              transition wave_cost compact wave_lab \

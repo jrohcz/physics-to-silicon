@@ -26,7 +26,7 @@ _start:
     andb $0xFE, %al
     outb %al, $0x92
 
-    /* Zero 24 KiB page-table area at 0x40000..0x45FFF using ES=0x1000 */
+    /* Zero 24 KiB page-table area at 0x40000..0x45FFF using ES=0x4000 */
     mov $0x4000, %ax
     mov %ax, %es
     xor %di, %di
@@ -37,13 +37,13 @@ _start:
     /* PML4[0] at 0x40000 -> PDPT at 0x41000 (P|RW) */
     movl $0x41003, %es:0x0000
 
-    /* PDPT[0..3] at 0x41000 -> PD0..PD3 at 0x12000..0x15000 */
+    /* PDPT[0..3] at 0x41000 -> PD0..PD3 at 0x42000..0x45000 */
     movl $0x42003, %es:0x1000
     movl $0x43003, %es:0x1008
     movl $0x44003, %es:0x1010
     movl $0x45003, %es:0x1018
 
-    /* Fill 2048 x 2 MiB PDEs at 0x12000..0x45FFF (4 GiB total) */
+    /* Fill 2048 x 2 MiB PDEs at 0x42000..0x45FFF (4 GiB total) */
     mov $0x4200, %ax
     mov %ax, %es
     xor %di, %di

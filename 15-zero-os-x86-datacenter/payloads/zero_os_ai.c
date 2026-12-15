@@ -881,10 +881,8 @@ __attribute__((noinline)) static void test_transformer_10m(void) {
     float diff = final_checksum[0] - final_checksum[1];
     if (diff < 0.0f) diff = -diff;
     uint64_t diff_milli = (uint64_t)(diff * 1000.0f);
-    puts_raw("  200-token end-to-end activation drift |FP32 - atg5| = 0.");
-    if (diff_milli < 100) uart_putc('0');
-    if (diff_milli < 10) uart_putc('0');
-    put_dec(diff_milli);
+    puts_raw("  200-token end-to-end weighted checksum drift |FP32 - atg5| = ");
+    put_fix3(diff_milli);
     puts_raw(" (total_params="); put_dec(total_params); puts_raw(")\n");
 
     g_arena_ptr = saved_arena;

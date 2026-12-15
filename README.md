@@ -1,70 +1,101 @@
-# lets-break-computer-science
+# physics-to-silicon
 
-> Most of the last 70 years of Computer Science above physics is stacked UX for human working memory.
->
-> What happens when we move universality from **runtime** to **synthesis time** - compiling human intent directly into minimal, formally verified machines without an OS, apps, or a human-readable middle - and then red-team every claim on real physical silicon?
+> **Deriving minimal, formally verified computing machines from behavioral contracts and physical limits — tested on bare-metal Xtensa, RISC-V, and x86-64 silicon.**
 
-We test which parts of an application can move from a running system into a generated program. The repository includes proofs, emulators, hardware observations and failed experiments. Each type of evidence answers a different question.
+Most of the modern computing stack above physics optimizes for human working memory and runtime generality. This repository asks a constructive question:
 
-**Start with the [overnight evidence audit](audit/2026-12-15/README.md).** It pairs the first measurements with the repeat, records three interrupted stages, and includes a Python checker that needs no boards. The [campaign report](OVERNIGHT-2026-12-15.md) gives the original research context.
+1. **Downward to physics:** If we specify *only* what external observers can demand and what physical transitions or noise budgets cost, which architectural structures (registers, time pointers, circular/quadrature phase coordinates, block radices, Fermi-like threshold capacities) emerge out of mathematical necessity — and which conventional abstractions disappear?
+2. **Upward to bare silicon:** When universality moves from **runtime** to **synthesis time** — compiling intent directly into verified bare-metal machines with zero OS, zero VM, and zero human-readable middle — what survives hostile red-team attacks and hardware joule measurements across real chips?
 
-The hardware protection observations come from a single bench. Independent confirmation, root cause and the scope of any product impact remain open.
+The repository preserves every positive result, mathematical certificate, hardware silicon discovery, and **failed/pruned hypothesis**. Start with the offline checkers below (which require no attached boards), the [overnight silicon audit](audit/2026-12-15/README.md), and the [campaign report](OVERNIGHT-2026-12-15.md).
+
+*(Originally started on December 14, 2026 under the working title `lets-break-computer-science`.)*
 
 ---
 
-## Headline Physical Silicon Findings
+## Headline Results Across Physics, Proofs & Three Silicon Architectures
 
-1. **Killing the OS, Apps, and Bytecode VM (`06` + `08`):**
-   - On **ESP8266EX** (`06-polymorphic-device/`), a single **2,640-byte** zero-OS receiver switches live between Z3-proved 32 B and 192 B OLED/LED machines with zero reflash (versus a 119.4 MB Linux/Docker/Python/SQLite/HTTP baseline).
-   - On **ESP32-C3** (`08-proof-carrying-silicon/`), we killed the bytecode VM too: a **2,192-byte** bare-metal RV32I M-mode monitor (`2,272 B` ROM image, zero C compiler, zero SDK, zero RTOS, zero interpreter) executes Z3-verified, hardware-SHA256-signed, raw native RV32I machine code directly at **160 MHz** inside hardware RISC-V PMP (`0.83 us - 6.31 us` per task, zero reflash).
-2. **Live ESP32-C3 Hardware RISC-V PMP Bypass & Full 3-Layer Red-Team Audit (`12`):**
-   - Hostile testing (`12-overnight-verdict/redteam_08_poc.py`) broke all three layers of unhardened `08` live on physical silicon, uncovering an **ESP32-C3 rev v0.4 hardware RISC-V PMP bypass**: with `PMP.L = 0`, a U-mode store (`sw`) to PMP-denied M-mode SRAM immediately followed (0 intervening instructions) by an ID-stage trap (`ecall`, `ebreak`, or illegal opcode) **commits an arbitrary 32-bit write directly into M-mode SRAM** (`SECRET_ADDR` canary and `MON_STATE.exec_count` overwritten and verified via `PING`) even as `mcause=7` latches.
-   - **Follow-up `PMP.L = 1` verification & errata check ([`PMP-LOCK-VERIFICATION.md`](12-overnight-verdict/PMP-LOCK-VERIFICATION.md)):** Locking a read-only PMP entry (`L = 1, W = 0`) blocked all three `sw + {ecall, ebreak, illegal}` writes live on physical silicon (`verify_pmp_lock.py`, RAM-only), confirming that the ID-stage trap raises privilege before the store commits. `PMP.L = 1` protects immutable M-mode memory (code/keys), but cannot protect writable M-mode SRAM (stack/state) because M-mode itself needs `W = 1` - requiring bus-level World Controller / PMS and/or pre-execution Z3 verification. Checked against `espressif/esp-chip-errata` on Dec 15, 2026 (lists `CPU-863`, `RMT-897`, `ADC-183`, `ADC-270`; no PMP / `sw + trap` erratum documented).
-   - **Z3 formal verification over the binary rejected every single bypass payload in `< 0.5 ms` before it touched the chip**, while the audit also caught a Layer 2 MAC-leak signing oracle and vacuous Layer 1 Z3 postconditions (setting up v2 hardening as the next milestone).
+1. **Zero-OS 64-bit x86-64 Gigabit Ethernet & Real BitNet b1.58 LLM in L3 Cache (`15`):**
+   - Applying the joint radix block rule from [`05-from-physics/geometry/radix/`](05-from-physics/geometry/radix/README.md) (`5` trits per byte, $3^5 = 243 \le 256$, zero multiplications and zero bit-unpacking shifts), a **38,552-byte (`37.6 KiB`)** bare-metal x86-64 server ([`zero_os_llm.c`](15-zero-os-x86-datacenter/payloads/zero_os_llm.c): Long Mode + AVX1 trampoline, custom AMT-safe PCI DMA driver for Intel 82579LM, ARP/UDP, freestanding math with zero `libc`/`libm`, zero TCP/IP, zero interrupts `cli`, hardware RAPL metering) runs a real QAT-trained **7.88M BitNet b1.58 LLM** (`2.16 MiB` total weights, 100% resident inside the **3 MiB L3 cache** of a 2012 Intel Core i5-3470T) at **`838.7 tok/s` streamed over Gigabit Ethernet** (`11.45 mJ/tok` RAPL, **`593/593` exact token-for-token match** against PyTorch).
+   - Bare-metal Ethernet RPC latency on the node is **`0.4 - 0.5 us`** (`p99 = 0.5 us`), while hardware RAPL isolates the DDR3 memory wall (`761.74 pJ/B` vs `107.07 pJ/B` in L1D, accounting for **> 95%** of FP32 AVX GEMV energy) and shows why elementwise 2-bit ternary unpacking stalls (`3.85 GMAC/s`) where joint 5-trit block lookup breaks through (`10.70 GMAC/s`, `3.51x` lower `pJ/MAC`).
+2. **Proof-Carrying Native Silicon & Live ESP32-C3 Hardware RISC-V PMP Bypass (`06`, `08`, `12`):**
+   - On **ESP8266EX** ([`06-polymorphic-device/`](06-polymorphic-device/README.md)), a **2,640-byte** zero-OS receiver switches live between Z3-proved 32 B and 192 B OLED/LED machines with zero reflash (versus a 119.4 MB Linux/Docker/Python/SQLite/HTTP baseline).
+   - On **ESP32-C3** ([`08-proof-carrying-silicon/`](08-proof-carrying-silicon/README.md)), a **2,192-byte** bare-metal RV32I M-mode monitor executes Z3-verified, HW-SHA256-signed native RV32I machine code directly at **160 MHz** (`0.83 us - 6.31 us`, zero VM, zero reflash).
+   - Hostile testing ([`12-overnight-verdict/AUDIT.md`](12-overnight-verdict/AUDIT.md)) broke all three unhardened layers live, uncovering an undocumented **ESP32-C3 rev v0.4 hardware RISC-V PMP bypass**: with `PMP.L = 0`, a U-mode `sw` to PMP-denied M-mode SRAM immediately followed (0 NOPs) by an ID-stage trap (`ecall`, `ebreak`, illegal opcode) **commits an arbitrary 32-bit write into M-mode SRAM** (`mcause=7`, `mstatus.MPP=0x1800`). Follow-up RAM-only testing ([`PMP-LOCK-VERIFICATION.md`](12-overnight-verdict/PMP-LOCK-VERIFICATION.md)) confirmed `PMP.L = 1` (`W = 0`) blocks the write for immutable M-mode regions while leaving writable M-mode SRAM dependent on bus-level PMS / World Controller + pre-execution Z3 binary verification (which rejected every exploit payload in `< 0.5 ms`). *(Single-bench hardware observation; independent multi-board confirmation and root-cause scope remain open.)*
 3. **Hardware TRNG GF(2) Subspace Collapse Caught Live on Silicon (`10`):**
-   - Entropy-starved ESP32-C3 hardware TRNG (`0x600260B0`, `DIG_CLK8M_EN=0`, SAR OFF, 14-cycle uniform bursts) passes every 1st-order randomness check (`H_bit = 1.000000`, `H_byte = 7.9974-7.9975`, `chi2 p = 0.84-0.92`, `16,384/16,384` unique words) while trapped inside a **29-dimensional GF(2) subspace** (`global_rank = 29/32`, 3 exact parity invariants holding on **16,384/16,384 words = 100%**). Enabling a single physical entropy source immediately restores `32/32` rank.
-4. **Clock drift on two boards (`10`)**
-   - The relative frequency estimates were -8.6659 and -9.5686 ppm. At those rates a clock would move from the center to the edge of a 250 us slot in 14.42 and 13.06 seconds. Two counters on the C3 agreed to within one 50 ns reference tick in these captures.
+   - Entropy-starved ESP32-C3 hardware TRNG (`0x600260B0`, `DIG_CLK8M_EN=0`, SAR OFF, 14-cycle bursts) passes standard 1st-order randomness tests (`H_bit = 1.000000`, `H_byte = 7.9974`, `chi2 p = 0.84-0.92`, `16,384/16,384` unique words) while trapped 100% inside a **29-dimensional GF(2) linear subspace** (`rank = 29/32`, 3 exact parity invariants across all 16,384 words). Enabling one physical entropy source immediately restores `32/32` rank.
+4. **Architectural Structures Derived Purely from Behavior, Topology & Thermal Physics (`05`, `13`, `14`, `16`):**
+   - **Emergence of a time register (`13`):** An 8-slot recurring agenda needs 8 bits unrestricted, but constraining every event to at most **1 bit flip** forces **11 bits** (`46` distance-2 futures `> C(10,2) = 45`), causing a 3-bit cyclic Gray time pointer to emerge from mutation locality alone (while removing the pointer in 8 bits explodes synthesized FPGA logic ~60x from `31` to `1,813` LUT4s).
+   - **Beyond binary cells — lines vs. circles & potential-well shaping (`14`):** No 8 bounded linear axes of *any* finite resolution (`P_q^8`) can run the 8-slot agenda under 1-step moves (9 suffice; ternary `P_3` requires **10 axes**, proved via replayable RUP UNSAT certificates). Five movable elements uniquely force **1 eight-phase circle + 4 four-phase paired circles**. Under isotropic readout and thermal noise (`0.995 <= eta <= 1.007`), **every** regular linear-axis system fails single-shot `< 10^-9` readout while circular `C4` succeeds because tangential thermal jitter projects onto Cartesian sensors at second order (`1 - cos theta`); adding a `1/120` third spatial harmonic reshapes the barrier slope so 5 circles pass under identical stiffness limits.
+   - **Spectral hiding & direct Fermi-capacity actuation (`05/resonance`, `16`):** An exact population count over 32,768 sites can live in a coupled resonator spectrum while remaining hidden (`<= 7.60e-8`) from every exterior boundary contact (including passive back-acting loads). Replacing force summation (`30.5 ppm` bias fragility) with a **fixed-capacity receiver** containing a single movable energy level lifts bias tolerance 2,700x to `+-1/12` with non-equilibrium failure `<= 2.83e-10`.
 
 ---
 
-## Repository Map (Live & Reproducible)
+## Repository Map
 
-### Foundations, x86 Bare-Metal, RTL & Physical Bounds
-1. **[`00-physics-map/`](00-physics-map/README.md)** - First-principles map of physical computation substrates (`01-physical-substrates.md`), audit of 12 foundational CS & hardware pillars (`02-sacred-assumptions.md`), hostile cross-critiques (`03a`, `03b`), and synthesis.
-2. **[`01-delete-the-middle/boot-sector-calendar/`](01-delete-the-middle/boot-sector-calendar/README.md)** - 512-byte x86 boot-sector calendar (201 B code + 236 B schedule). Boots on real SeaBIOS with zero OS, reads hardware RTC, writes VGA text memory, sets the next alarm, and executes `HLT` (`0.0 mIPS` idle).
-3. **[`05-from-physics/`](05-from-physics/README.md)** - Formal proofs, real-chip reanalyses, and hardware builds:
-   - [`live-calendar/`](05-from-physics/live-calendar/README.md) - 512-byte editable x86 calendar with 2 hardware interrupts (RTC + PS/2 keyboard) and zero software register spills.
-   - [`durable-calendar/`](05-from-physics/durable-calendar/README.md) - 1,536-byte x86 calendar surviving 25 forced QEMU crashes mid-write across a 13-byte persistent medium, with live schema migration.
-   - [`fpga/`](05-from-physics/fpga/README.md) - Synthesized & Z3-verified Verilog RTL (`iCE40 HX8K`, zero CPU, 8x fewer enabled RAM read ports).
-   - [`rram/`](05-from-physics/rram/README.md), [`noise/`](05-from-physics/noise/README.md), [`energy/`](05-from-physics/energy/README.md), [`geometry/`](05-from-physics/geometry/README.md), [`one-bit/`](05-from-physics/one-bit/README.md) - Real Ember RRAM chip measurements, 3.44M ICPE memory power scans, adaptive zero-error read proofs, and exact communication/storage bounds.
-   - [`laborator.html`](05-from-physics/laborator.html) - Standalone offline interactive lab with 6 experiments.
+### I. Physical Foundations, x86 Boot Sectors, FPGA RTL & Information Bounds
+- **[`00-physics-map/`](00-physics-map/README.md)** — Physical computation substrates (`01`), audit of 12 sacred CS/hardware assumptions with falsifiable kill-tests (`02`), and adversarial cross-critiques (`03a`, `03b`).
+- **[`01-delete-the-middle/boot-sector-calendar/`](01-delete-the-middle/boot-sector-calendar/README.md)** — 512-byte zero-OS x86 boot-sector calendar on SeaBIOS (hardware RTC alarm + VGA text + `HLT` at `0.0 mIPS` idle).
+- **[`05-from-physics/`](05-from-physics/README.md)** — Proofs, chip reanalyses, and bare-metal/RTL prototypes:
+  - [`live-calendar/`](05-from-physics/live-calendar/README.md) & [`durable-calendar/`](05-from-physics/durable-calendar/README.md) — 512 B dual-IRQ editable x86 calendar (zero software register spills) and 1,536 B crash-safe calendar surviving 25 forced crashes across 13 persistent bytes with live schema upgrade.
+  - [`fpga/`](05-from-physics/fpga/README.md) — Z3-proved CPU-free Verilog observer (`iCE40 HX8K`, 8x fewer enabled RAM read ports).
+  - [`geometry/`](05-from-physics/geometry/README.md) & [`geometry/radix/`](05-from-physics/geometry/radix/README.md) — Arithmetic tensor geometry, triangle communication lower bounds (`1.516899n`), block capacity theorem ($\sum \lfloor \log_2 D_j \rfloor \ge n$), and GF(3) ternary circuits over archived RRAM supports.
+  - [`resonance/`](05-from-physics/resonance/README.md) — Spectral wave observer on 32,768 coupled sites, exterior undetectability bound, distributed 48x57 filter, and spectral width rigidity theorem ([interactive Czech demo](05-from-physics/resonance/pokus.html)).
+  - [`rram/`](05-from-physics/rram/README.md), [`noise/`](05-from-physics/noise/README.md), [`one-bit/`](05-from-physics/one-bit/README.md), [`path/`](05-from-physics/path/README.md), [`free-window/`](05-from-physics/free-window/README.md), [`machine/`](05-from-physics/machine/README.md), [`scale/`](05-from-physics/scale/README.md), [`energy/`](05-from-physics/energy/README.md), and standalone lab [`laborator.html`](05-from-physics/laborator.html).
 
-### Physical Dual-Board Silicon Bench (`ESP8266EX` + `ESP32-C3`)
-4. **[`06-polymorphic-device/`](06-polymorphic-device/README.md)** - Zero-OS polymorphic device on physical **IdeaSpark ESP8266MOD** (2,640 B bare-metal receiver + Z3 safety verifier + pixel-exact offline emulator [`oled.html`](06-polymorphic-device/oled.html) + [`COMPARISON.md`](06-polymorphic-device/COMPARISON.md) + verified hardware run photos).
-5. **[`08-proof-carrying-silicon/`](08-proof-carrying-silicon/README.md)** - Zero-OS, zero-VM native RV32I proof-carrying execution on physical **ESP32-C3** (2,192 B M-mode monitor @ 160 MHz, Z3 over RV32I semantics, hardware SHA-256 HMAC, hardware RISC-V PMP, verbatim silicon transcript [`live-silicon-transcript.txt`](08-proof-carrying-silicon/live-silicon-transcript.txt)). *Note: see `12-overnight-verdict/` for live red-team breaks requiring v2 hardening.*
-6. **[`09-alien-synthesis/`](09-alien-synthesis/README.md)** - *(Honest Negative / Pruned)* Bounded Z3 superoptimization vs. Clang 19.1.7 `-O3` across 306 live ESP32-C3 runs (all 3 wins collapsed to ties on 1-line C rewrites; Clang won on branching `clip`) + RAM-only 111.67 ACKed fps ESP8266 OLED overclock (unverified visually, no SDK baseline).
-7. **[`10-beyond-binary-silicon/`](10-beyond-binary-silicon/README.md)** - Spin optimization, sample statistics and clock measurements. The hybrid solver changed rank between runs. Binary framing beat every pulse timing setting on both links. See the [paired evidence](audit/2026-12-15/README.md).
-8. **[`12-overnight-verdict/`](12-overnight-verdict/AUDIT.md)** - Hostile red-team audit, live hardware reproduction across both chips, ruthless branch pruning, standalone live PoC ([`redteam_08_poc.py`](12-overnight-verdict/redteam_08_poc.py)), and RAM-only `PMP.L = 1` mitigation verification + official errata check ([`PMP-LOCK-VERIFICATION.md`](12-overnight-verdict/PMP-LOCK-VERIFICATION.md), [`verify_pmp_lock.py`](12-overnight-verdict/verify_pmp_lock.py)).
+### II. Dual-Board Microcontroller Silicon Bench (`ESP8266EX` + `ESP32-C3`)
+- **[`06-polymorphic-device/`](06-polymorphic-device/README.md)** — 2,640 B zero-OS polymorphic receiver on physical IdeaSpark ESP8266MOD + Z3 verifier + pixel-exact [`oled.html`](06-polymorphic-device/oled.html) + Docker/Linux instruction accounting ([`COMPARISON.md`](06-polymorphic-device/COMPARISON.md)).
+- **[`08-proof-carrying-silicon/`](08-proof-carrying-silicon/README.md)** — 2,192 B native RV32I M-mode monitor @ 160 MHz on physical ESP32-C3 (Z3 binary verification + HW SHA-256 + HW RISC-V PMP).
+- **[`09-alien-synthesis/`](09-alien-synthesis/README.md)** — *(Honest Negative / Pruned)* Bounded Z3 superoptimization vs. Clang 19.1.7 `-O3` (all 3 apparent wins tied on 1-line C rewrites; Clang won with branching on `clip`) + unverified 111.67 ACKed fps OLED I2C overclock.
+- **[`10-beyond-binary-silicon/`](10-beyond-binary-silicon/README.md)** — Live ESP32-C3 TRNG `29/32` GF(2) subspace collapse (`10A`), dual-crystal `-9 ppm` drift & `50 ns` timer agreement (`10C`), plus pruned Ising noise solver (`10B`) and pulse-timing link (`10D`) negatives.
+- **[`12-overnight-verdict/`](12-overnight-verdict/AUDIT.md)** & **[`audit/2026-12-15/`](audit/2026-12-15/README.md)** — Hostile 3-layer red-team audit, live ESP32-C3 `sw + ID-trap` PMP bypass PoC ([`redteam_08_poc.py`](12-overnight-verdict/redteam_08_poc.py)), RAM-only `PMP.L = 1` verification ([`verify_pmp_lock.py`](12-overnight-verdict/verify_pmp_lock.py)), and paired repeat-run audit.
 
-### Geometrie stavů, paměť a chování hmoty (v češtině)
-9. **[`13-calendar-from-behavior/`](13-calendar-from-behavior/CTI.md)** — Kolik bitů stojí čas? Odvození hranice 11 bitů (`8 dat + 3bitový ukazatel`) z čistého chování při max. 1 změně na operaci, 60× exploze logiky na FPGA bez ukazatele (`31 → 1 813 LUT`), interaktivní ukázka [`kalendar.html`](13-calendar-from-behavior/kalendar.html).
-10. **[`14-state-geometry/`](14-state-geometry/README.md)** — Odstranění předpokladu binární buňky: 8 konečných přímek nestačí nikdy / 9 stačí ([`DUKAZ.md`](14-state-geometry/DUKAZ.md)), přesná mez 10 pro 3polohové přímky s RUP/SAT certifikáty ([`TROJICE.md`](14-state-geometry/TROJICE.md)), topologické vynucení ukazatele na 5 kruzích ([`PET.md`](14-state-geometry/PET.md)), fyzikální limit sinusových jamek ([`HMOTA.md`](14-state-geometry/HMOTA.md)) a jeho prolomení 3. harmonickou ve tvaru jamky ([`TVAR.md`](14-state-geometry/TVAR.md)), jeden nosič v 256 jamkách a 1 277 průchodech ([`CASTICE.md`](14-state-geometry/CASTICE.md)), plus 8 interaktivních HTML laboratoří a [`experiment-14.pdf`](14-state-geometry/experiment-14.pdf).
+### III. State-Space Geometry, Topology & Direct Physical Actuation (in Czech)
+- **[`13-calendar-from-behavior/`](13-calendar-from-behavior/README.md)** ([česky `CTI.md`](13-calendar-from-behavior/CTI.md)) — Exact 8-bit vs. 11-bit behavioral state bounds, 110,592 mapped gate-level checks across 6 synthesized `iCE40` machines, and standalone [`kalendar.html`](13-calendar-from-behavior/kalendar.html).
+- **[`14-state-geometry/`](14-state-geometry/README.md)** — 15 proofs and physical models beyond binary cells (9-line & 10-ternary-line bounds with C++17-verified RUP certificates, 5-circle clock theorem, non-planar single-particle genus `g >= 179`, Kramers/first-passage & 3rd-harmonic potential shaping, 142x3 routed netlists, 8 offline HTML labs, and 17-page illustrated vector report [`experiment-14.pdf`](14-state-geometry/experiment-14.pdf)).
+- **[`16-prime-pusobeni/`](16-prime-pusobeni/README.md)** — Direct physical actuation without sensors or rounding: passive boundary invisibility, force-cancellation fragility vs. potential barriers ([`JAMKA.md`](16-prime-pusobeni/JAMKA.md)), and fixed-capacity single-level threshold actuation ([`KAPACITA.md`](16-prime-pusobeni/KAPACITA.md), [`tah.html`](16-prime-pusobeni/tah.html)).
 
-### Zero-OS x86-64 AVX AI & Gigabit Ethernet uzel (Lenovo M92p, v češtině)
-11. **[`15-zero-os-x86-datacenter/`](15-zero-os-x86-datacenter/README.md)** — Holý 64bitový x86-64 křemík (Intel Core i5-3470T @ 2,90 GHz, 0 OS, 0 Linuxu, 0 TCP/IP, 0 přerušení `cli`): **15A** (`zero_os_ai.c`, 38 KiB) měří fyzickou paměťovou zeď přes hardwarový RAPL (`L1D 107 pJ/B` vs `DDR3 762 pJ/B`), ověřuje `atg-radix` 5 tritů/bajt (`3^5 = 243 ≤ 256`, `err=0`) na `10,70 GMAC/s` (`914 pJ/MAC`, 2,85× rychleji a 3,51× úsporněji než AVX FP32) a 10,49M 4vrstvý Transformer v 3 MiB L3 na `837,39 tok/s` (`11,47 mJ/tok`, 3 µs jitter). **15B** (`zero_os_node.c`, 24,7 KiB) přidává vlastní DMA ovladač gigabitové síťovky Intel 82579LM (se živým Intel ME/AMT): PING na M92p `0,5 µs` (`med RTT 181,8 µs` přes macOS), `2048×2048` GEMV po síti `1 820 RPC/s` (`7,63 GMAC/s`) a 10,49M Transformer po drátě `724,36 tok/s`. **15C** (`zero_os_llm.c`, 37,6 KiB) nahrazuje syntetické váhy skutečným natrénovaným **7,88M BitNet b1.58 LLM** (`2,16 MiB` v `atg-radix`, 100 % v `3 MiB` L3, TinyStories `val_loss = 1,5704` / `ppl = 4,81`): upload vah po UDP za `525 ms` (`CRC32 = 0x2a9820a4`), **5/5 = `593/593` tokenů 100 % exact match** proti PyTorch/NumPy a živý streaming anglických příběhů po Gigabit Ethernetu rychlostí **`838,7 tok/s`** (`11,45 mJ/tok` RAPL).
+### IV. Zero-OS 64-bit x86-64 AVX AI & Gigabit Ethernet Node (`Lenovo M92p`, in Czech)
+- **[`15-zero-os-x86-datacenter/`](15-zero-os-x86-datacenter/README.md)** — Bare-metal Long Mode + AVX1 + hardware RAPL energy X-ray (`15A`), 24.7 KiB AMT-safe Intel 82579LM Gigabit Ethernet compute node with `0.5 us` server handling (`15B`), and 37.6 KiB bare-metal **7.88M BitNet b1.58 LLM server** (`2.16 MiB` in `atg-radix` 5t/B inside `3 MiB` L3 cache) streaming exact stories at **`838.7 tok/s` over 1GbE** (`11.45 mJ/tok`, `593/593` token match, `15C`).
 
 ---
 
-## The Honest Boundary (What Survived Every Attack)
+## Offline Verification (No Hardware Required)
 
-Removing human-facing layers does not repeal physics or security engineering. Across all 12 experiments and hostile audits, four boundaries proved irreducible:
+Every major mathematical proof, archived measurement table, RUP certificate, and bare-metal LLM checkpoint can be audited offline using standard Python 3 and a C/C++ compiler:
 
-- **Physical noise, entropy & information geometry:** Digital restoration, word/cache-line geometry, binary framing over jittery links (`881x - 4,039x` over timing), and algebraic GF(2) verification of hardware entropy sources remain load-bearing.
-- **Optimizing compilers on standard ISA kernels:** Local SMT synthesis does not easily beat modern `-O3` compilers once source idioms are clean or branches help.
-- **Defense-in-depth cannot trust any single layer blindly:** Unlocked hardware isolation (`PMP.L = 0`) failed on real silicon under `sw + ID-stage trap`; authentication failed when error paths leaked computed MACs; formal verification failed where functional postconditions were vacuous.
-- **Formal verification becomes mandatory, not optional**, once humans stop reading the middle - and the specifications themselves must be tested adversarially with negative stubs.
+```bash
+# 1. Overnight dual-MCU silicon campaign & repeat-run arithmetic audit
+python3 audit/2026-12-15/verify.py
 
-## Status
+# 2. Arithmetic tensor geometry, ternary intersection circuits & spectral observer bounds
+(cd 05-from-physics/geometry/radix && sh check.sh)
+(cd 05-from-physics/resonance && python3 -B certificate.py)
 
-Open research playground started December 14, 2026. All hardware runs use reversible flash or RAM-only ROM boot (`zero eFuses touched`).
+# 3. Behavioral 11-bit proof & all 110,592 mapped gate-level state checks (Experiment 13)
+(cd 13-calendar-from-behavior && shasum -a 256 -c SHA256SUMS && python3 -B proof.py && bash run.sh)
+
+# 4. State-space geometry rational/interval bounds & C++17 RUP UNSAT certificates (Experiment 14)
+(cd 14-state-geometry && shasum -a 256 -c SHA256SUMS && python3 -B short_axes.py && python3 -B ternary.py)
+
+# 5. Zero-OS BitNet b1.58 LLM CRC32 & 593/593 exact token replay in freestanding C (Experiment 15C)
+(cd 15-zero-os-x86-datacenter && shasum -a 256 -c SHA256SUMS && python3 -B scripts/verify_offline_15c.py)
+
+# 6. Direct physical actuation rational bounds & 81,536 occupancy checks (Experiment 16)
+(cd 16-prime-pusobeni && python3 -B meze.py && python3 -B kapacita.py)
+```
+
+---
+
+## What Survived Every Attack (The Irreducible Skeleton)
+
+Deleting human-facing layers does not repeal physics or adversarial security:
+
+- **Data movement & representation geometry dominate arithmetic:** Hauling 4-byte weights from DDR3 burned > 95% of GEMV package energy (`3,047 / 3,162 pJ`); non-binary symbols only beat binary hardware when processed as joint blocks ($3^5 \le 2^8$), while circular/quadrature state trajectories physically outlast linear levels under isotropic noise.
+- **Optimizing compilers still rule clean ISA kernels:** Bounded SMT synthesis did not beat Clang `-O3` once C idioms were clean or branching helped (`09`).
+- **No single isolation or statistical check is self-sufficient:** Unlocked silicon `PMP.L = 0` leaked `sw + ID-trap` writes into M-mode SRAM (`12`), 1st-order entropy/chi-square tests missed a 29/32 GF(2) TRNG collapse (`10A`), and formal specs passed zeroing stubs until tested adversarially with negative controls.
+- **Formal verification becomes mandatory once humans leave the middle** — and the specifications, hardware barriers, and thermodynamic budgets must be cross-checked together.
+
+## License
+
+[MIT](LICENSE) · All physical hardware tests use reversible flash or RAM-only boot (`zero eFuses touched`).
