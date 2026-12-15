@@ -55,8 +55,8 @@ The repository preserves every positive result, mathematical certificate, hardwa
 - **[`14-state-geometry/`](14-state-geometry/README.md)** — 15 proofs and physical models beyond binary cells (9-line & 10-ternary-line bounds with C++17-verified RUP certificates, 5-circle clock theorem, non-planar single-particle genus `g >= 179`, Kramers/first-passage & 3rd-harmonic potential shaping, 142x3 routed netlists, 8 offline HTML labs, and 17-page illustrated vector report [`experiment-14.pdf`](14-state-geometry/experiment-14.pdf)).
 - **[`16-prime-pusobeni/`](16-prime-pusobeni/README.md)** — Direct physical actuation without sensors or rounding: passive boundary invisibility, force-cancellation fragility vs. potential barriers ([`JAMKA.md`](16-prime-pusobeni/JAMKA.md)), and fixed-capacity single-level threshold actuation ([`KAPACITA.md`](16-prime-pusobeni/KAPACITA.md), [`tah.html`](16-prime-pusobeni/tah.html)).
 
-### IV. Zero-OS 64-bit x86-64 AVX AI & Gigabit Ethernet Node (`Lenovo M92p`, in Czech)
-- **[`15-zero-os-x86-datacenter/`](15-zero-os-x86-datacenter/README.md)** — Bare-metal Long Mode + AVX1 + hardware RAPL energy X-ray (`15A`), 24.7 KiB AMT-safe Intel 82579LM Gigabit Ethernet compute node with `0.5 us` server handling (`15B`), and 37.6 KiB bare-metal **7.88M BitNet b1.58 LLM server** (`2.16 MiB` in `atg-radix` 5t/B inside `3 MiB` L3 cache) streaming exact stories at **`838.7 tok/s` over 1GbE** (`11.45 mJ/tok`, `593/593` token match, `15C`).
+### IV. Zero-OS 64-bit x86-64 AVX AI & Gigabit Ethernet Node (`Lenovo M92p`)
+- **[`15-zero-os-x86-datacenter/`](15-zero-os-x86-datacenter/README.md)** ([česky `README.cs.md`](15-zero-os-x86-datacenter/README.cs.md)) — Bare-metal Long Mode + AVX1 + hardware RAPL energy X-ray (`15A`), 24.7 KiB AMT-safe Intel 82579LM Gigabit Ethernet compute node with `0.5 us` server handling (`15B`), and 37.6 KiB bare-metal **7.88M BitNet b1.58 LLM server** (`2.16 MiB` in `atg-radix` 5t/B inside `3 MiB` L3 cache) streaming exact stories at **`838.7 tok/s` over 1GbE** (`11.45 mJ/tok`, `593/593` token match, `15C`).
 
 ---
 
