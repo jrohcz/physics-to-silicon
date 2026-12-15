@@ -8,7 +8,7 @@ Tento experiment přímo navazuje na zjištění z [`05-from-physics/geometry/ra
 
 1. **Část 1 — L3-Stránkovaná Kortikální Banka na holém křemíku (`Lenovo M92p`, `i5-3470T`, `504,3M` parametrů):**
    - Místo jednoho monolitického modelu, který na každém tokenu naráží do paměťové zdi DDR3 (`761,74 pJ/B` z Experimentu 15A), držíme ve fyzické DDR3 paměti (`141,05 MiB` z `4 GiB` RAM, `47×` více než kapacita L3 cache) banku **64 specializovaných `atg-radix` (`5 tritů/bajt`, $3^5 = 243 \le 256$) kortikálních sloupců** (`64 × 2 311 040 B = 64 × 7,88M = 504,3M` ternárních + int8 parametrů).
-   - Aktivní specialista (`2,204 MiB`) se z chladné DDR3 natáhne unrollovanými 256bitovými AVX instrukcemi (`vmovaps`) přímo do **`3 MiB` L3 cache** (`OP_CORTICAL_PAGE_IN = 20`) za ~`150–190 µs` (~`1,8 mJ`) a následně generuje tokeny **100 % uvnitř L3 cache** (`OP_L3_BENCH = 21` / `OP_LLM_BURST = 15`), přičemž kernel přímo na křemíku měří kontrast proti per-token DDR3 thrashingu přes všech 64 sloupců (`OP_THRASH_BENCH = 22`).
+   - Aktivní specialista (`2,204 MiB`) se z chladné DDR3 natáhne unrollovanými 256bitovými AVX instrukcemi (`vmovaps`) přímo do **`3 MiB` L3 cache** (`OP_CORTICAL_PAGE_IN = 20`) za naměřený medián `319,9 µs` (`7,22 GB/s`, `3,475 mJ` RAPL) a následně generuje tokeny **100 % uvnitř L3 cache** (`OP_L3_BENCH = 21` / `OP_LLM_BURST = 15`), přičemž kernel přímo na křemíku měří kontrast proti per-token DDR3 thrashingu přes všech 64 sloupců (`OP_THRASH_BENCH = 22`).
 2. **Část 2 — On-Chip Ring-0 RV32I Bit-Blaster & RUP UNSAT Verifikátor (Zero-Z3 TCB):**
    - V Experimentu 08 běžel Z3 SMT solver na hostitelském Macu (~50 MB C++ binárka mimo křemík). Zde jsme **přímo do 52,38KiB Zero-OS bare-metal kernelu M92p** ([`rv32i_rup_gate.h`](payloads/rv32i_rup_gate.h)) zabudovali deterministický 32bitový RISC-V (`RV32I`) symbolický DAG bit-blaster se strukturním hashováním hradel (CSE) a 2-watched-literal **Reverse Unit Propagation (RUP)** verifikátor důkazů nesplnitelnosti (`UNSAT`).
    - M92p po čistém UDP (`10.92.0.10:9292`) přijme **nedůvěryhodný surový strojový kód RV32I + RUP důkaz**, sama v Ring-0 křemíku sestaví CNF formuli pokrývající **všech $2^{128}$ 32bitových vstupních čtveřic**, ověří paměťovou bezpečnost (`64 B` aréna), ukončení, **imunitu vůči ESP32-C3 `sw + ID-trap` hardwarovému PMP bypassu** (objev z [`12-overnight-verdict`](../12-overnight-verdict/AUDIT.md)) i **úplnou funkční specifikaci** (včetně exaktní **multimnožinové permutace** pro 4prvkovou třídicí síť, která poráží nulovací podvod z Break 3!).
@@ -24,7 +24,7 @@ Tento experiment přímo navazuje na zjištění z [`05-from-physics/geometry/ra
                      │     exp17_cortical_rup.pxe = 53 632 B (52,38 KiB, 0 OS)  │
                      │                                                          │
    1 GbE Raw UDP     │  [Část 1] 64× 2,204 MiB DDR3 Kortikální Banka (504,3M)   │
-  10.92.0.10:9292    │           ──(AVX-256 vmovaps ~160 µs)──► 3 MiB L3 Slot   │
+  10.92.0.10:9292    │           ──(AVX-256 vmovaps ~320 µs)──► 3 MiB L3 Slot   │
  ┌─────────────────► │                                                          │
  │                   │  [Část 2] Ring-0 RV32I Bit-Blaster + RUP UNSAT Brána     │
  │                   │           (2^128 vstupů, C3 PMP guard, multiset sort4)   │
@@ -86,7 +86,7 @@ cd ~/Projects/physics-to-silicon   # případně git clone https://github.com/jr
 git pull origin main
 
 # Zkompiluje 52,38KiB bare-metal kernel přímo jako boot.pxe pro TFTP server Macu mini:
-python3 17-cortical-rup-silicon/scripts/build_pxe.py ~/Projects/m92p-baremetal-lab/tftp/boot.pxe
+python3 17-cortical-rup-silicon/scripts/build_pxe.py ~/Projects/m92p-baremetal-lab/tftpboot/boot.pxe
 ```
 
 ### Krok 2: Hard-reset Lenovo M92p do PXE přes Intel AMT (`10.92.0.2`)
@@ -112,3 +112,32 @@ python3 17-cortical-rup-silicon/scripts/run_3chip_organism.py \
 ```
 
 *(Pokud chceš otestovat jen samotnou M92p bez USB mikrokontrolérů, přidej `--no-c3 --no-oled`. Pokud se porty na Macu mini jmenují jinak, zkontroluj `ls /dev/cu.*` a uprav `--c3-port` / `--oled-port`.)*
+
+---
+
+## 3. Ověřené Živé Výsledky na 3 Čipech (`results/exp17_live_3chip_run.txt`)
+
+Změřeno živě 15. prosince 2026 přes všechny tři fyzické čipy (`Lenovo M92p i5-3470T` + `ESP32-C3` + `ESP8266EX SSD1306 OLED`), bez OS, bez TCP/IP, bez Z3 v TCB a bez zápisu do flash paměti (SOL boot log v [`results/exp17_sol_boot.txt`](results/exp17_sol_boot.txt), celý živý výpis v [`results/exp17_live_3chip_run.txt`](results/exp17_live_3chip_run.txt)):
+
+| Fáze / Metrika na křemíku | Živý naměřený výsledek | Poznámka |
+| --- | --- | --- |
+| **Zero-OS PXE obraz (`exp17_cortical_rup.pxe`)** | `53 632 B` (`52,38 KiB`) | Nabootováno v 37 TFTP blocích; `0 OS, 0 TCP, 0 Z3, 0 interrupts` |
+| **Upload modelu (16paketové klouzavé UDP okno)** | `27,4 ms` (`662,5 Mbps`) | `2 267 088 B` (`CRC32 = 0x2a9820a4`); naplnění 64 DDR3 slotů `46,5 ms` |
+| **AVX-256 DDR3 -> L3 swap (`2,204 MiB`)** | `319,9 µs` med (`7,22 GB/s`) | `min 299,0 µs`, `p99 383,0 µs`; RAPL `3,475 mJ/swap` (Core `2,264 mJ`) |
+| **Horká 3 MiB L3 kortex (64 tokenů bare-metal)** | `910,1 tok/s` (`1,099 ms/tok`) | RAPL `10,75 mJ/tok` (Core `8,24 mJ/tok`) |
+| **Chladná 141 MiB DDR3 (64 různých slotů)** | `875,6 tok/s` (`1,142 ms/tok`) | RAPL `11,30 mJ/tok` (Core `8,45 mJ/tok`) |
+| **Golden #1 bitově přesný UDP stream (`120/120`)** | `854,1 wire tok/s` (`862,9 CPU`) | `120/120` přesná shoda s PyTorchem, `11,21 mJ/tok` |
+| **M92p Ring-0 RUP ACCEPT (`telemetry4_rup`)** | `128,75 ms` (`1 137,05 mJ`) | `11 759` RUP kroků (`454 400 B`, `tx 6,5 ms`), `CERT = 0xbf6832c4` |
+| **M92p Ring-0 RUP ACCEPT (`sort4_multiset_rup`)** | `142,66 ms` (`1 267,82 mJ`) | `19 651` RUP kroků (`660 564 B`, `tx 7,9 ms`), všech $2^{128}$ vstupů, `CERT = 0x4efbe1a4` |
+| **M92p Ring-0 RUP ACCEPT (`clamp_affine_rup`)** | `0,38 ms` | `38` RUP kroků (`2 496 B`, `tx 0,3 ms`), `CERT = 0x0938fa51` |
+| **M92p Ring-0 zamítnutí red-team útoků (`4/4`)** | `0,7 µs` až `408,4 µs` | `atk_c3_pmp_sw_ecall` zastaven za `0,7 µs` (`status=4`), všechna `CERT = 0x00000000` |
+| **ESP32-C3 U-mode běh (`160 MHz` RISC-V)** | `9/9` vektorů přesně (`0,40–0,49 µs`) | `64–78` cyklů, `pmpcfg0 = 0x0c080b08`, HW SHA-256 HMAC, `canary_ok = 1` |
+| **ESP8266EX `128×64` SSD1306 OLED verdikt** | `1 066 B` PD6 zobrazeno (`5 000 ms`) | Živá telemetrie vykreslená na fyzickém OLED displeji (`sha256=a4cbea395d67e413`) |
+
+### Klíčové empirické zjištění: `atg-radix` už samo láme paměťovou zeď DDR3
+
+Před měřením na živém křemíku jsme čekali, že per-token thrashing přes `141,05 MiB` chladné DDR3 (`47×` větší než L3) výrazně shodí propustnost a explicitní kopírování do L3 se zaplatí pod 1 token. Reálný křemík ukázal něco ještě zajímavějšího:
+
+- Čtení čerstvého `2,204MiB` slotu z chladné DDR3 na každém tokenu pořád drželo **`875,6 tok/s`** (`11,30 mJ/tok`) — jen o **`3,8 %` pomaleji** a **`5,1 %` vyšší energii** než horká 3MiB L3 (`910,1 tok/s`, `10,75 mJ/tok`).
+- **Proč:** zabalení 5 ternárních vah do 1 bajtu (`atg-radix`) srazilo paměťový provoz `20×` oproti FP32 (`2,204 MiB/tok` → sekvenční nárok `~1,9 GB/s`, hluboko pod reálnou streaming propustností dvoukanálové DDR3 na Ivy Bridge `7,22+ GB/s`). Hardwarový L2/L3 stream prefetcher schová téměř celou latenci DDR3 za výpočet L1D tabulek.
+- **Architektonický dopad:** explicitní `memcpy` page-in (`319,9 µs`, `3,475 mJ`) se vyplatí až při setrvání ve stejném sloupci alespoň **`7,4` tokenů po sobě** (latence) nebo **`6,3` tokenů** (RAPL energie). Pro řídké MoE směrování přes 64 specialistů (`504,3M` parametrů) na každém tokenu tak `atg-radix` streamuje přímo z DDR3 přes `875 tok/s` bez jakéhokoliv kopírování.

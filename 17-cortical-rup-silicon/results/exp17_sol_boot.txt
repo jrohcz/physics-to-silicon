@@ -1,0 +1,7 @@
+
+====================================================================
+=== M92p ZERO-OS L3 CORTICAL BANK (504M) + RING-0 RUP GATE (E17) ===
+====================================================================
+[NIC] 82579LM UP MAC=00:23:24:46:B3:5B
+[ARENA] 64-Slot DDR3 Cortical Vault (141 MiB) + Ring-0 RUP Gate allocated up to 0x0E08E000
+EXP17_NODE_READY IP=10.92.0.10 UDP:9292 (0 OS, 0 TCP, 0 Z3, 0 interrupts)

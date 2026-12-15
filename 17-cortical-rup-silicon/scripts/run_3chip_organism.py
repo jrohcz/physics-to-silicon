@@ -1132,14 +1132,18 @@ def run_live_3chip(args: argparse.Namespace) -> int:
         dd_tok_s = n_bench / (dd_b["cpu_us"] / 1e6)
         l3_mj = (l3_b["pkg_uj"] / 1000.0) / n_bench
         dd_mj = (dd_b["pkg_uj"] / 1000.0) / n_bench
+        delta_us = (dd_b["cpu_us"] - l3_b["cpu_us"]) / n_bench
+        delta_mj = dd_mj - l3_mj
+        be_time = f"{med_swap_us / delta_us:.1f} tok" if delta_us > 0 else "n/a"
+        be_eng = f"{swap_pkg_mj / delta_mj:.1f} tok" if delta_mj > 0 else "n/a"
         print(
             f"[PART 1: L3 vs DDR3 WALL] ({n_bench} autoregressive tokens, pure bare-metal RDTSC + RAPL):\n"
             f"  Hot 3 MiB L3 Cortex:   {l3_tok_s:6.1f} tok/s ({l3_b['cpu_us']/1000.0/n_bench:.3f} ms/tok) | "
             f"RAPL {l3_mj:.2f} mJ/tok (Core {(l3_b['pp0_uj']/1000.0)/n_bench:.2f} mJ/tok)\n"
             f"  Cold 141 MiB DDR3:     {dd_tok_s:6.1f} tok/s ({dd_b['cpu_us']/1000.0/n_bench:.3f} ms/tok) | "
             f"RAPL {dd_mj:.2f} mJ/tok (Core {(dd_b['pp0_uj']/1000.0)/n_bench:.2f} mJ/tok)\n"
-            f"  => L3 Cortical Paging Advantage: {l3_tok_s/dd_tok_s:.2f}x faster, {dd_mj/max(l3_mj,1e-6):.2f}x lower energy/tok "
-            f"(swap amortizes in <1 token!)"
+            f"  => L3 vs Cold-DDR3 Delta: {l3_tok_s/dd_tok_s:.2f}x speed, {dd_mj/max(l3_mj,1e-6):.2f}x energy "
+            f"(explicit page-in break-even: {be_time} latency, {be_eng} RAPL energy)"
         )
 
         # Verify bit-exact Golden #1 completion on Slot 0 + custom prompt if given
