@@ -1,0 +1,1 @@
+/* No evolutionary search in the thermal calibration image. */

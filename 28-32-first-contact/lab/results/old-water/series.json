@@ -1,0 +1,756 @@
+{
+  "result": {
+    "blocks": 16,
+    "n": 256,
+    "hits": [
+      256,
+      136
+    ],
+    "rates": [
+      1.0,
+      0.53125
+    ],
+    "exact": [
+      16,
+      0
+    ],
+    "nonconstant_hits": [
+      224,
+      132
+    ],
+    "nonconstant_n": 224,
+    "blank_hits": [
+      160,
+      112
+    ],
+    "paired": [
+      16,
+      0
+    ],
+    "p": 1.52587890625e-05,
+    "passed": true
+  },
+  "seconds_before_main": 55988.416,
+  "records": [
+    {
+      "index": 0,
+      "law": 2,
+      "first": 0,
+      "from_shore": [
+        252,
+        1,
+        256
+      ],
+      "from_sky": [
+        254,
+        1,
+        256
+      ],
+      "min_margin": 38,
+      "max_delay_us": 292,
+      "joules": 1647.2805,
+      "seconds": 307.30192,
+      "sham": {
+        "word": 1048,
+        "score": 6,
+        "mask": 4,
+        "answers": 10498,
+        "erased": 0,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 8,
+        "blank_hits": 12,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 156,
+        "score": 7,
+        "mask": 2,
+        "answers": 4656,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 12,
+        "exact": 1,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 1,
+      "law": 4,
+      "first": 0,
+      "from_shore": [
+        249,
+        3,
+        256
+      ],
+      "from_sky": [
+        249,
+        0,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 291,
+      "joules": 1617.1243,
+      "seconds": 307.300531,
+      "sham": {
+        "word": 2752,
+        "score": 6,
+        "mask": 9,
+        "answers": 3885,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 4,
+        "blank_hits": 4,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 1048,
+        "score": 8,
+        "mask": 4,
+        "answers": 17441,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 12,
+        "exact": 1,
+        "early_replies": 66
+      }
+    },
+    {
+      "index": 2,
+      "law": 11,
+      "first": 1,
+      "from_shore": [
+        255,
+        0,
+        256
+      ],
+      "from_sky": [
+        251,
+        2,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 289,
+      "joules": 1616.345,
+      "seconds": 307.300631,
+      "live": {
+        "word": 1046,
+        "score": 7,
+        "mask": 11,
+        "answers": 51195,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 12,
+        "exact": 1,
+        "early_replies": 64
+      },
+      "sham": {
+        "word": 1218,
+        "score": 7,
+        "mask": 3,
+        "answers": 11475,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 12,
+        "blank_hits": 4,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 3,
+      "law": 13,
+      "first": 1,
+      "from_shore": [
+        253,
+        1,
+        256
+      ],
+      "from_sky": [
+        251,
+        2,
+        256
+      ],
+      "min_margin": 38,
+      "max_delay_us": 1067,
+      "joules": 1614.4794,
+      "seconds": 307.3003,
+      "live": {
+        "word": 57,
+        "score": 8,
+        "mask": 13,
+        "answers": 61432,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 12,
+        "exact": 1,
+        "early_replies": 64
+      },
+      "sham": {
+        "word": 4,
+        "score": 6,
+        "mask": 12,
+        "answers": 21685,
+        "erased": 1,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 12,
+        "blank_hits": 12,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 4,
+      "law": 8,
+      "first": 0,
+      "from_shore": [
+        252,
+        1,
+        256
+      ],
+      "from_sky": [
+        251,
+        2,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 287,
+      "joules": 1617.7114,
+      "seconds": 307.301408,
+      "sham": {
+        "word": 1038,
+        "score": 7,
+        "mask": 10,
+        "answers": 23597,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 12,
+        "blank_hits": 4,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 1040,
+        "score": 8,
+        "mask": 8,
+        "answers": 7232,
+        "erased": 1,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 4,
+        "exact": 1,
+        "early_replies": 67
+      }
+    },
+    {
+      "index": 5,
+      "law": 14,
+      "first": 1,
+      "from_shore": [
+        250,
+        4,
+        256
+      ],
+      "from_sky": [
+        250,
+        1,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 289,
+      "joules": 1654.1215,
+      "seconds": 307.300795,
+      "live": {
+        "word": 18,
+        "score": 8,
+        "mask": 14,
+        "answers": 64335,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 12,
+        "exact": 1,
+        "early_replies": 64
+      },
+      "sham": {
+        "word": 2071,
+        "score": 6,
+        "mask": 7,
+        "answers": 63166,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 8,
+        "blank_hits": 4,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 6,
+      "law": 10,
+      "first": 1,
+      "from_shore": [
+        253,
+        1,
+        256
+      ],
+      "from_sky": [
+        256,
+        0,
+        256
+      ],
+      "min_margin": 38,
+      "max_delay_us": 292,
+      "joules": 1653.2671,
+      "seconds": 307.30005,
+      "live": {
+        "word": 1038,
+        "score": 8,
+        "mask": 10,
+        "answers": 22074,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 8,
+        "exact": 1,
+        "early_replies": 64
+      },
+      "sham": {
+        "word": 3,
+        "score": 6,
+        "mask": 0,
+        "answers": 0,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 8,
+        "blank_hits": 8,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 7,
+      "law": 6,
+      "first": 0,
+      "from_shore": [
+        252,
+        1,
+        256
+      ],
+      "from_sky": [
+        250,
+        1,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 284,
+      "joules": 1616.9223,
+      "seconds": 307.300922,
+      "sham": {
+        "word": 1031,
+        "score": 6,
+        "mask": 5,
+        "answers": 35901,
+        "erased": 0,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 8,
+        "blank_hits": 8,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 1376,
+        "score": 8,
+        "mask": 6,
+        "answers": 40354,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 8,
+        "exact": 1,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 8,
+      "law": 1,
+      "first": 0,
+      "from_shore": [
+        253,
+        1,
+        256
+      ],
+      "from_sky": [
+        251,
+        1,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 297,
+      "joules": 1618.052,
+      "seconds": 307.301343,
+      "sham": {
+        "word": 1376,
+        "score": 6,
+        "mask": 6,
+        "answers": 43636,
+        "erased": 0,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 4,
+        "blank_hits": 12,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 9,
+        "score": 8,
+        "mask": 1,
+        "answers": 33072,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 12,
+        "exact": 1,
+        "early_replies": 65
+      }
+    },
+    {
+      "index": 9,
+      "law": 7,
+      "first": 0,
+      "from_shore": [
+        253,
+        0,
+        256
+      ],
+      "from_sky": [
+        254,
+        2,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 289,
+      "joules": 1618.5705,
+      "seconds": 307.300916,
+      "sham": {
+        "word": 54,
+        "score": 6,
+        "mask": 15,
+        "answers": 65535,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 12,
+        "blank_hits": 12,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 2071,
+        "score": 8,
+        "mask": 7,
+        "answers": 31677,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 4,
+        "exact": 1,
+        "early_replies": 66
+      }
+    },
+    {
+      "index": 10,
+      "law": 5,
+      "first": 0,
+      "from_shore": [
+        252,
+        2,
+        256
+      ],
+      "from_sky": [
+        247,
+        2,
+        256
+      ],
+      "min_margin": 36,
+      "max_delay_us": 291,
+      "joules": 1619.8195,
+      "seconds": 307.300043,
+      "sham": {
+        "word": 57,
+        "score": 8,
+        "mask": 13,
+        "answers": 65489,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 12,
+        "blank_hits": 8,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 1031,
+        "score": 8,
+        "mask": 5,
+        "answers": 54541,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 8,
+        "exact": 1,
+        "early_replies": 65
+      }
+    },
+    {
+      "index": 11,
+      "law": 15,
+      "first": 1,
+      "from_shore": [
+        252,
+        1,
+        256
+      ],
+      "from_sky": [
+        249,
+        4,
+        256
+      ],
+      "min_margin": 36,
+      "max_delay_us": 289,
+      "joules": 1620.2075,
+      "seconds": 307.301021,
+      "live": {
+        "word": 54,
+        "score": 8,
+        "mask": 15,
+        "answers": 65535,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 16,
+        "exact": 1,
+        "early_replies": 63
+      },
+      "sham": {
+        "word": 3,
+        "score": 6,
+        "mask": 0,
+        "answers": 0,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 0,
+        "blank_hits": 0,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 12,
+      "law": 12,
+      "first": 1,
+      "from_shore": [
+        252,
+        2,
+        256
+      ],
+      "from_sky": [
+        252,
+        3,
+        256
+      ],
+      "min_margin": 36,
+      "max_delay_us": 290,
+      "joules": 1630.7803,
+      "seconds": 307.301511,
+      "live": {
+        "word": 4,
+        "score": 8,
+        "mask": 12,
+        "answers": 46182,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 8,
+        "exact": 1,
+        "early_replies": 66
+      },
+      "sham": {
+        "word": 57,
+        "score": 7,
+        "mask": 13,
+        "answers": 65458,
+        "erased": 1,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 12,
+        "blank_hits": 8,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 13,
+      "law": 3,
+      "first": 1,
+      "from_shore": [
+        252,
+        1,
+        256
+      ],
+      "from_sky": [
+        252,
+        1,
+        256
+      ],
+      "min_margin": 36,
+      "max_delay_us": 288,
+      "joules": 1625.9246,
+      "seconds": 307.301826,
+      "live": {
+        "word": 1218,
+        "score": 7,
+        "mask": 3,
+        "answers": 60240,
+        "erased": 0,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 8,
+        "exact": 1,
+        "early_replies": 62
+      },
+      "sham": {
+        "word": 2752,
+        "score": 7,
+        "mask": 9,
+        "answers": 41893,
+        "erased": 1,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 8,
+        "blank_hits": 8,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 14,
+      "law": 9,
+      "first": 1,
+      "from_shore": [
+        253,
+        2,
+        256
+      ],
+      "from_sky": [
+        251,
+        3,
+        256
+      ],
+      "min_margin": 37,
+      "max_delay_us": 290,
+      "joules": 1616.9038,
+      "seconds": 307.301176,
+      "live": {
+        "word": 2752,
+        "score": 7,
+        "mask": 9,
+        "answers": 24089,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 16,
+        "blank_hits": 8,
+        "exact": 1,
+        "early_replies": 62
+      },
+      "sham": {
+        "word": 57,
+        "score": 7,
+        "mask": 13,
+        "answers": 64374,
+        "erased": 1,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 12,
+        "blank_hits": 8,
+        "exact": 0,
+        "early_replies": 64
+      }
+    },
+    {
+      "index": 15,
+      "law": 0,
+      "first": 0,
+      "from_shore": [
+        249,
+        5,
+        256
+      ],
+      "from_sky": [
+        253,
+        2,
+        256
+      ],
+      "min_margin": 36,
+      "max_delay_us": 294,
+      "joules": 1619.0916,
+      "seconds": 307.301158,
+      "sham": {
+        "word": 57,
+        "score": 7,
+        "mask": 13,
+        "answers": 64498,
+        "erased": 1,
+        "commit_us": 153600000,
+        "read_us": 153600005,
+        "hits": 4,
+        "blank_hits": 0,
+        "exact": 0,
+        "early_replies": 64
+      },
+      "live": {
+        "word": 3,
+        "score": 8,
+        "mask": 0,
+        "answers": 0,
+        "erased": 0,
+        "commit_us": 307200000,
+        "read_us": 307200005,
+        "hits": 16,
+        "blank_hits": 16,
+        "exact": 1,
+        "early_replies": 68
+      }
+    }
+  ]
+}

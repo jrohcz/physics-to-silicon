@@ -1,0 +1,87 @@
+{
+  "qualification": {
+    "observations": 80,
+    "bytes": 656,
+    "sha": "0269314deed34e0f29b297be0cc5eb271e8f941aef91daa17ec78543be10112f"
+  },
+  "00": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "658db9fb097d709677835b8769a39f9ae8cdbd396494f7f299f0accd21ee49d3"
+  },
+  "01": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "4cc5dbc73c662758a366cb65ffb26f4e1672e21684fb5041cbe225e5cbee3602"
+  },
+  "02": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "b85913f6aa48ee5d9a5be9b49f6564a67cdf106245ab3cee8c097c039304f8db"
+  },
+  "03": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "8724cada384dae680f4ae87cba88fd41da24e6b54708784e0f0e5bb644c3319d"
+  },
+  "04": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "b28573d428d5cf48596cd7f0a4098913090bd77e5a03f3d8085404fb7e90ad4b"
+  },
+  "05": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "920bf00dc207cbd68e6b49c2a890fcdbf9e16596daa416d6a94542c9e0ea5e5e"
+  },
+  "06": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "1cab83a0209319c42b398f9e989d45fd15e67ccd04a3a59b4acc18768db7ae26"
+  },
+  "07": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "3e073e598981a7aafe8ccb34de0ca7031119456505ffdbedaf9f2d61f1f5f458"
+  },
+  "08": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "c09ee8411ca97c9d1ab80cf0f4b8dc3a6e36d7fbf4757ed9cfd4f741151e82ab"
+  },
+  "09": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "0abd246e0700c006685d07a97ece48d2f5aa99f797c6da18a4560d9aa4ef52f8"
+  },
+  "10": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "7b0d9d0cdef57b0588132b4b40d9ba2dd458d164f4d5b127134c7a85c2a62bb1"
+  },
+  "11": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "f176ea82348594ffc111442a8292c3a003ceddbffadc56dff0bbaf1975ab614a"
+  },
+  "12": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "46a1cc31b52c357b041a06984a3f203c090da54c8fa72ed5f05eb891e1022195"
+  },
+  "13": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "8e333ca3281b1cfd94757d88c1657b42568b5da6339338122bd50efbd9307ef8"
+  },
+  "14": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "6a5f09a8bcc83e473f82fb7e56709cf93746373719eb0530688d8d4266fbce71"
+  },
+  "15": {
+    "observations": 904,
+    "bytes": 7248,
+    "sha": "be4781a7d3b1a3141151a08e6f5010889bbc3c90a83a2b27bfce99c1266bd1e7"
+  }
+}

@@ -34,6 +34,8 @@ The repository preserves every positive result, mathematical certificate, hardwa
 6. **What Must Survive — `29 B` Continuation, `147.9 MB` Weight-Bank Elimination, Live `2 B` Cross-Arch Handoff & The Right to Revise (`19`, `20–27`):**
    - **Exact behavioral minimums & `192 B -> 29 B` reconstruction (`19`):** Two pasts (`Let` vs. ` Let`) emit `254` identical greedy tokens (`0` bits without intervention), yet split (` Tom` vs. ` Lily`) if a human inserts ` to` at step **`241`** — proving an exact `1`-bit survival bound through step 241. Over `2,044` single-token histories (`49,056` matched IDs across `arm64` and zero-OS `x86-64`), behavioral quotients yield exact `9 / 10 / 11`-bit bounds and standalone model-free binary tables (`2,735 - 47,699 B`, `34,748/34,748` checks). Enumerative coding of deviations compresses Experiment 18's `192 B` story to **`29 B`** (`149,876,736` exact KV bytes verified) at a measured ~3x RAPL energy/time trade-off (`151.82 ms` / `1,471 mJ` vs. `48.72 ms` / `454 mJ`).
    - **From `147.9 MB` of weights to `2 B` on bare metal and the right to change your mind (`20–27`):** On the fixed ` and farmer` behavioral slice of the Experiment 17 BitNet model, the entire **`147,906,560 B`** 64-variant weight bank disappears (`20`); bare-metal Lenovo images verify `131,073` paths across `2,164,256` responses (`21`) and execute a **live 2-byte `Mac -> zero-OS Lenovo -> Mac` handoff** with zero neural-network weights (`26`, interactive [`Dva-bajty.html`](20-27-how-much-past-must-survive/26-jeden-okamzik/Dva-bajty.html)). Allowing future human revisions (`27`) jumps the exact message minimum from **`1 bit`** (read only) to **`14 bits`** (1 revision, `10,832` classes) to **`18 bits`** (2 revisions, `134,948` classes; unlimited revisions force all `262,144` states and a rigid 1:1 physical switch wiring under single-flip transitions).
+7. **[First contact · From stone to rain in two bits](28-32-first-contact/README.md) (Experiments 28 and 32)**
+   - A program on the bare-metal Lenovo learned to move a simulated stone using feedback from a second core. A misread training question changed its future answers. A fixed shoreline driven by rain reproduced **96/96** recorded test answers, including the same four mistakes. For this dialogue, the two possible next answers are a minimal fixed-width description of the past. Both players share the rules in advance. [Try the offline demo](28-32-first-contact/two-bits.html) or [inspect the 97 handoffs](28-32-first-contact/lab/results/rain/echo/transfer/assessment.json).
 
 ---
 
@@ -67,6 +69,7 @@ The repository preserves every positive result, mathematical certificate, hardwa
 - **[`18-time-in-registers/`](18-time-in-registers/README.md)** ([česky `README.cs.md`](18-time-in-registers/README.cs.md)) — Cross-architecture `192 B` continuation (`arm64` <-> zero-OS `x86-64`, `175/175` tokens verbatim, `4,096x` smaller than live KV cache) and time-in-registers AVX prefill (`2.74x` on-chip speedup, `-64%` RAPL package energy, `169.44 -> 49.29 ms` wire wait at 128 IDs, `712,458,240` exact KV bytes verified).
 - **[`19-what-must-survive/`](19-what-must-survive/README.md)** ([česky `README.cs.md`](19-what-must-survive/README.cs.md)) — Exact behavioral lower bounds (`0` vs. `1` bit at step 241; `9/10/11`-bit quotients over `2,044` histories compiled into weight-free machines), **`29 B`** enumerative story continuation (`149.88M` KV bytes verified, measured ~3x RAPL latency/energy trade-off), plus non-canonical tokenization and sampler-state limits (`+8` bits).
 - **[`20-27-how-much-past-must-survive/`](20-27-how-much-past-must-survive/README.md)** ([česky `VYSLEDKY-20-27.md`](20-27-how-much-past-must-survive/VYSLEDKY-20-27.md)) — Eight-experiment suite (`20–27`) eliminating the `147.9 MB` 64-variant weight bank, proving `63`/`64`-bit single-move and synchronization thresholds (`22–23`), streaming order & concurrency bounds (`24–26`, live **2-byte Mac ↔ zero-OS Lenovo ↔ Mac** handoff + standalone [`Dva-bajty.html`](20-27-how-much-past-must-survive/26-jeden-okamzik/Dva-bajty.html)), and the **`1 / 14 / 18`-bit right-to-revise** theorem forcing 1:1 physical switch wiring (`27`).
+- **[`28-32-first-contact/`](28-32-first-contact/README.md)** ([česky](28-32-first-contact/lab/README.md)) — Experiments 28 and 32. Two physical CPU cores, simulated wave memory, an exact two-bit handoff and [three offline downloads](28-32-first-contact/README.md#downloads).
 
 ---
 
@@ -105,6 +108,10 @@ python3 audit/2026-12-15/verify.py
 
 # 10. Eight-experiment suite: weight-bank elimination, 2 B handoff & right-to-revise (Experiments 20-27)
 (cd 20-27-how-much-past-must-survive && python3 -B overit.py)
+
+# 11. First contact (Experiments 28 and 32)
+(cd 28-32-first-contact/lab && python3 -B bezcasu.py prenos '@10 11111111')
+(cd 28-32-first-contact/lab && python3 -B overit.py)
 ```
 
 ---

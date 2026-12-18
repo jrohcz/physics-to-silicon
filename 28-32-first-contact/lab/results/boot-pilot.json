@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-17T18:14:41.534+00:00",
+  "before": [
+    654316033,
+    6708,
+    32496,
+    4,
+    0
+  ],
+  "previous": "E27",
+  "previous_sha": "7c460a67efc50c8bfcfb546cf0a42a31620ac2e5b908a856340a71aad1a6844c",
+  "next": "pilot",
+  "sha": "2c6bf176ca0a1cb1204ad5fde3b4ae7f3439d46037639c67712c89e4ab69993d",
+  "actions": [
+    [
+      "ChangeBootOrder",
+      [
+        "0"
+      ]
+    ],
+    [
+      "SetBootConfigRole",
+      [
+        "0"
+      ]
+    ],
+    [
+      "RequestPowerStateChange",
+      [
+        "0"
+      ]
+    ]
+  ],
+  "after": {
+    "magic": 674365441,
+    "key": 598934926,
+    "cpuid": 198313,
+    "leaf6": 119,
+    "bsp": 0,
+    "smt_shift": 1,
+    "smt": 2,
+    "package_threads": 4,
+    "apic": 4276095232,
+    "tsc_mhz": 2900,
+    "esu": 16,
+    "local_dts": 2283667456,
+    "package_dts": 2283667456,
+    "launch": 0,
+    "online": 1,
+    "remote_id": 2,
+    "topology": 2,
+    "boot_dts": 2283995136,
+    "remote6": 119,
+    "skew_lo": 4294967256,
+    "skew_hi": 4294967295,
+    "roundtrip_cycles": 332,
+    "job": 0,
+    "kind": 0,
+    "flags": 0,
+    "dual": 0,
+    "n": 0,
+    "n2": 0,
+    "cut": 0,
+    "cut2": 0,
+    "late": 0,
+    "late2": 0,
+    "elapsed_lo": 0,
+    "elapsed_hi": 0,
+    "sent": 16,
+    "returned": 16,
+    "min_margin": 25,
+    "skew": -40,
+    "elapsed": 0.0
+  },
+  "checked": "2026-12-17T18:15:04.385+00:00",
+  "readback": "2c6bf176ca0a1cb1204ad5fde3b4ae7f3439d46037639c67712c89e4ab69993d"
+}

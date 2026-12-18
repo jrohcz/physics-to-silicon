@@ -1,0 +1,18 @@
+{
+  "trials": 256,
+  "correct": 256,
+  "histories": {
+    "FF": 57,
+    "BB": 58,
+    "FB": 74,
+    "BF": 67
+  },
+  "ages": {
+    "1000000": 76,
+    "1000003": 57,
+    "1000002": 65,
+    "1000001": 58
+  },
+  "different_inputs": 166,
+  "trace_sha": "fc820f15dec029bed3b7dadd17eb9b8c9bc5282a4006849141a37f6fdc8ded4d"
+}

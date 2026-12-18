@@ -1,0 +1,717 @@
+{
+  "result": {
+    "n": 16,
+    "arms": 1024,
+    "experiment": [
+      956,
+      945,
+      960,
+      512
+    ],
+    "repeat": [
+      521,
+      515,
+      0,
+      512
+    ],
+    "correct_rates": [
+      0.93359375,
+      0.5087890625
+    ],
+    "paired": [
+      16,
+      0
+    ],
+    "p": 1.52587890625e-05,
+    "all_questions": 12,
+    "all_readers": 16,
+    "both": 12,
+    "from_shore": [
+      19960,
+      115,
+      20224
+    ],
+    "from_sky": [
+      29818,
+      177,
+      30336
+    ],
+    "min_lead_us": 599706,
+    "min_margin": 35,
+    "passed": true
+  },
+  "records": [
+    {
+      "index": 0,
+      "sign": 0,
+      "founder": 3,
+      "question": 50,
+      "reader": 100,
+      "train": 44,
+      "profiles": [
+        0,
+        13,
+        9
+      ],
+      "complement": 0,
+      "exact_reader": 1,
+      "experiment": [
+        54,
+        55,
+        48,
+        32
+      ],
+      "repeat": [
+        31,
+        30,
+        0,
+        32
+      ],
+      "from_shore": [
+        1251,
+        4,
+        1264
+      ],
+      "from_sky": [
+        1868,
+        10,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 299,
+      "min_lead_us": 599998,
+      "joules": 11706.3017,
+      "seconds": 2275.300975
+    },
+    {
+      "index": 1,
+      "sign": 0,
+      "founder": 108,
+      "question": 12,
+      "reader": 44,
+      "train": 48,
+      "profiles": [
+        1,
+        14,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        59,
+        56,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        33,
+        0,
+        32
+      ],
+      "from_shore": [
+        1253,
+        1,
+        1264
+      ],
+      "from_sky": [
+        1870,
+        10,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 1217,
+      "min_lead_us": 599998,
+      "joules": 11709.8241,
+      "seconds": 2275.300642
+    },
+    {
+      "index": 2,
+      "sign": 0,
+      "founder": 53,
+      "question": 76,
+      "reader": 44,
+      "train": 47,
+      "profiles": [
+        2,
+        13,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        61,
+        61,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        32,
+        0,
+        32
+      ],
+      "from_shore": [
+        1251,
+        5,
+        1264
+      ],
+      "from_sky": [
+        1872,
+        4,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 296,
+      "min_lead_us": 599843,
+      "joules": 11714.2662,
+      "seconds": 2275.301565
+    },
+    {
+      "index": 3,
+      "sign": 0,
+      "founder": 32,
+      "question": 19,
+      "reader": 100,
+      "train": 45,
+      "profiles": [
+        3,
+        12,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        63,
+        61,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        35,
+        0,
+        32
+      ],
+      "from_shore": [
+        1250,
+        5,
+        1264
+      ],
+      "from_sky": [
+        1863,
+        12,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 487,
+      "min_lead_us": 599998,
+      "joules": 12016.132,
+      "seconds": 2275.300145
+    },
+    {
+      "index": 4,
+      "sign": 1,
+      "founder": 114,
+      "question": 110,
+      "reader": 91,
+      "train": 43,
+      "profiles": [
+        4,
+        10,
+        6
+      ],
+      "complement": 0,
+      "exact_reader": 1,
+      "experiment": [
+        54,
+        53,
+        48,
+        32
+      ],
+      "repeat": [
+        32,
+        32,
+        0,
+        32
+      ],
+      "from_shore": [
+        1243,
+        9,
+        1264
+      ],
+      "from_sky": [
+        1871,
+        10,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 292,
+      "min_lead_us": 599998,
+      "joules": 11733.557,
+      "seconds": 2275.301564
+    },
+    {
+      "index": 5,
+      "sign": 1,
+      "founder": 20,
+      "question": 118,
+      "reader": 91,
+      "train": 47,
+      "profiles": [
+        5,
+        10,
+        6
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        63,
+        62,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        33,
+        0,
+        32
+      ],
+      "from_shore": [
+        1243,
+        11,
+        1264
+      ],
+      "from_sky": [
+        1870,
+        6,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 292,
+      "min_lead_us": 599736,
+      "joules": 11725.4914,
+      "seconds": 2275.301803
+    },
+    {
+      "index": 6,
+      "sign": 1,
+      "founder": 91,
+      "question": 100,
+      "reader": 91,
+      "train": 48,
+      "profiles": [
+        6,
+        9,
+        6
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        61,
+        61,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        32,
+        0,
+        32
+      ],
+      "from_shore": [
+        1249,
+        9,
+        1264
+      ],
+      "from_sky": [
+        1874,
+        8,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 791,
+      "min_lead_us": 599936,
+      "joules": 11726.8424,
+      "seconds": 2275.300198
+    },
+    {
+      "index": 7,
+      "sign": 0,
+      "founder": 8,
+      "question": 60,
+      "reader": 100,
+      "train": 45,
+      "profiles": [
+        7,
+        8,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        61,
+        59,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        32,
+        0,
+        32
+      ],
+      "from_shore": [
+        1249,
+        6,
+        1264
+      ],
+      "from_sky": [
+        1866,
+        11,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 845,
+      "min_lead_us": 599706,
+      "joules": 11721.153,
+      "seconds": 2275.301519
+    },
+    {
+      "index": 8,
+      "sign": 0,
+      "founder": 60,
+      "question": 8,
+      "reader": 44,
+      "train": 48,
+      "profiles": [
+        8,
+        7,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        62,
+        62,
+        64,
+        32
+      ],
+      "repeat": [
+        30,
+        27,
+        0,
+        32
+      ],
+      "from_shore": [
+        1257,
+        4,
+        1264
+      ],
+      "from_sky": [
+        1851,
+        19,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 297,
+      "min_lead_us": 599918,
+      "joules": 11710.8775,
+      "seconds": 2275.300726
+    },
+    {
+      "index": 9,
+      "sign": 1,
+      "founder": 44,
+      "question": 87,
+      "reader": 91,
+      "train": 42,
+      "profiles": [
+        9,
+        2,
+        6
+      ],
+      "complement": 0,
+      "exact_reader": 1,
+      "experiment": [
+        52,
+        51,
+        48,
+        32
+      ],
+      "repeat": [
+        35,
+        34,
+        0,
+        32
+      ],
+      "from_shore": [
+        1244,
+        6,
+        1264
+      ],
+      "from_sky": [
+        1860,
+        12,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 297,
+      "min_lead_us": 599998,
+      "joules": 11970.6885,
+      "seconds": 2275.301497
+    },
+    {
+      "index": 10,
+      "sign": 1,
+      "founder": 54,
+      "question": 26,
+      "reader": 91,
+      "train": 46,
+      "profiles": [
+        10,
+        5,
+        6
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        63,
+        63,
+        64,
+        32
+      ],
+      "repeat": [
+        32,
+        33,
+        0,
+        32
+      ],
+      "from_shore": [
+        1247,
+        8,
+        1264
+      ],
+      "from_sky": [
+        1865,
+        14,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 300,
+      "min_lead_us": 599856,
+      "joules": 11721.7697,
+      "seconds": 2275.300734
+    },
+    {
+      "index": 11,
+      "sign": 1,
+      "founder": 27,
+      "question": 10,
+      "reader": 91,
+      "train": 43,
+      "profiles": [
+        11,
+        0,
+        6
+      ],
+      "complement": 0,
+      "exact_reader": 1,
+      "experiment": [
+        55,
+        53,
+        48,
+        32
+      ],
+      "repeat": [
+        32,
+        35,
+        0,
+        32
+      ],
+      "from_shore": [
+        1240,
+        9,
+        1264
+      ],
+      "from_sky": [
+        1843,
+        17,
+        1896
+      ],
+      "min_margin": 35,
+      "max_delay_us": 292,
+      "min_lead_us": 599733,
+      "joules": 11710.9031,
+      "seconds": 2275.301934
+    },
+    {
+      "index": 12,
+      "sign": 1,
+      "founder": 19,
+      "question": 96,
+      "reader": 91,
+      "train": 47,
+      "profiles": [
+        12,
+        3,
+        6
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        61,
+        61,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        33,
+        0,
+        32
+      ],
+      "from_shore": [
+        1244,
+        9,
+        1264
+      ],
+      "from_sky": [
+        1866,
+        8,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 290,
+      "min_lead_us": 599998,
+      "joules": 11691.6111,
+      "seconds": 2275.300499
+    },
+    {
+      "index": 13,
+      "sign": 1,
+      "founder": 50,
+      "question": 87,
+      "reader": 91,
+      "train": 46,
+      "profiles": [
+        13,
+        2,
+        6
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        62,
+        62,
+        64,
+        32
+      ],
+      "repeat": [
+        32,
+        30,
+        0,
+        32
+      ],
+      "from_shore": [
+        1246,
+        8,
+        1264
+      ],
+      "from_sky": [
+        1866,
+        10,
+        1896
+      ],
+      "min_margin": 36,
+      "max_delay_us": 1358,
+      "min_lead_us": 599801,
+      "joules": 11687.3119,
+      "seconds": 2275.300331
+    },
+    {
+      "index": 14,
+      "sign": 0,
+      "founder": 12,
+      "question": 108,
+      "reader": 44,
+      "train": 47,
+      "profiles": [
+        14,
+        1,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        62,
+        62,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        32,
+        0,
+        32
+      ],
+      "from_shore": [
+        1249,
+        10,
+        1264
+      ],
+      "from_sky": [
+        1853,
+        14,
+        1896
+      ],
+      "min_margin": 38,
+      "max_delay_us": 290,
+      "min_lead_us": 599743,
+      "joules": 11676.0346,
+      "seconds": 2275.301613
+    },
+    {
+      "index": 15,
+      "sign": 0,
+      "founder": 83,
+      "question": 71,
+      "reader": 44,
+      "train": 47,
+      "profiles": [
+        15,
+        0,
+        9
+      ],
+      "complement": 1,
+      "exact_reader": 1,
+      "experiment": [
+        63,
+        63,
+        64,
+        32
+      ],
+      "repeat": [
+        33,
+        32,
+        0,
+        32
+      ],
+      "from_shore": [
+        1244,
+        11,
+        1264
+      ],
+      "from_sky": [
+        1860,
+        12,
+        1896
+      ],
+      "min_margin": 37,
+      "max_delay_us": 1553,
+      "min_lead_us": 599998,
+      "joules": 11698.0556,
+      "seconds": 2275.300076
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "label": "coast",
+  "key": 3514464072,
+  "sha256": "6e9d34508e922a3bc3b940a585d325d82bec147834e21b7b49bcfe01f2df99a8",
+  "bytes": 32128,
+  "src": "0c9036ff19ecb16fe70e881a0d58b386c27b5bff781eb79f5ec80d48ac33cd02",
+  "inputs": {
+    "build.py": "accdd054842862475ebe08b0072c1c8ba4f39ae712c4939ed3b8c48a879aa151",
+    "origin/boot64_avx.s": "1c3169f89c1dbea7da1e0dafbadce4181a34c17147337f39b8adfc881ff023ad",
+    "origin/udp.inc": "9ca9b0663daaea16660682dc3b2563114c316a8f05f468e932899201108fc4f0",
+    "origin/build_x64_avx.py": "cc3fdff69e4ff081f6a5ef2e0ca62023a71b70b0ccf4d25d3b297ef34d4e2a36",
+    "origin/m92p.inc": "08bbc4186cb5883f4e378770041333e016e175057b40ff8b011f99e58d13d8c4",
+    "wave.h": "96cae346506c8d9be977f6c9a1fe1df6210a472db9aa1574f696a7d08e5ad1be",
+    "land.h": "e9a0c1e33314867e05817e8d150aabb2bf54ff178300f89e35064ba639f53527",
+    "thermal.h": "755205d4d518d72af4991a38bb73bbdfc1a59d955e60172e55eb5ab698f5a9e4",
+    "visit.h": "fe3326722c4bbd6eda4b0eaa0bac3c3814f683f9ac9fcab92be6465d2376d87c",
+    "station.h": "18187698d8d9bcfc7edac5592a8ee3c05f0ddd7f464ccb8ab396064023d5fa90"
+  },
+  "clang": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+}

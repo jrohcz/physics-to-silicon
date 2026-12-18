@@ -1,0 +1,175 @@
+{
+  "inputs": 1296,
+  "answers": 768,
+  "exact": 7,
+  "programs": [
+    {
+      "raw": "001510a248900805",
+      "inputs": 162,
+      "answers": 96,
+      "states": 41,
+      "table": {
+        "000": 1,
+        "001": 1,
+        "010": 0,
+        "011": 1,
+        "100": 1,
+        "101": 0,
+        "110": 0,
+        "111": null
+      },
+      "meanings": [
+        "0   obrať předchozí",
+        "1   jiné pravidlo"
+      ],
+      "learned": false
+    },
+    {
+      "raw": "000052a5001510a2",
+      "inputs": 162,
+      "answers": 96,
+      "states": 52,
+      "table": {
+        "000": 1,
+        "001": 0,
+        "010": 1,
+        "011": 1,
+        "100": 0,
+        "101": 0,
+        "110": 0,
+        "111": 1
+      },
+      "meanings": [
+        "0   obrať předposlední",
+        "1   zopakuj předchozí"
+      ],
+      "learned": true
+    },
+    {
+      "raw": "00014a16001510a2",
+      "inputs": 162,
+      "answers": 96,
+      "states": 39,
+      "table": {
+        "000": 0,
+        "001": 0,
+        "010": 0,
+        "011": 1,
+        "100": 1,
+        "101": 0,
+        "110": 1,
+        "111": 1
+      },
+      "meanings": [
+        "0   zopakuj předposlední",
+        "1   zopakuj předchozí"
+      ],
+      "learned": true
+    },
+    {
+      "raw": "04110a2100014a16",
+      "inputs": 162,
+      "answers": 96,
+      "states": 39,
+      "table": {
+        "000": 0,
+        "001": 1,
+        "010": 1,
+        "011": 1,
+        "100": 0,
+        "101": 0,
+        "110": 1,
+        "111": 0
+      },
+      "meanings": [
+        "0   zopakuj předchozí",
+        "1   obrať předposlední"
+      ],
+      "learned": true
+    },
+    {
+      "raw": "000052a504110a21",
+      "inputs": 162,
+      "answers": 96,
+      "states": 52,
+      "table": {
+        "000": 1,
+        "001": 1,
+        "010": 1,
+        "011": 0,
+        "100": 0,
+        "101": 1,
+        "110": 0,
+        "111": 0
+      },
+      "meanings": [
+        "0   obrať předposlední",
+        "1   obrať předchozí"
+      ],
+      "learned": true
+    },
+    {
+      "raw": "00014a1604110a21",
+      "inputs": 162,
+      "answers": 96,
+      "states": 39,
+      "table": {
+        "000": 0,
+        "001": 1,
+        "010": 0,
+        "011": 0,
+        "100": 1,
+        "101": 1,
+        "110": 1,
+        "111": 0
+      },
+      "meanings": [
+        "0   zopakuj předposlední",
+        "1   obrať předchozí"
+      ],
+      "learned": true
+    },
+    {
+      "raw": "04110a21000052a5",
+      "inputs": 162,
+      "answers": 96,
+      "states": 52,
+      "table": {
+        "000": 0,
+        "001": 0,
+        "010": 1,
+        "011": 0,
+        "100": 0,
+        "101": 1,
+        "110": 1,
+        "111": 1
+      },
+      "meanings": [
+        "0   zopakuj předchozí",
+        "1   zopakuj předposlední"
+      ],
+      "learned": true
+    },
+    {
+      "raw": "001510a2000052a5",
+      "inputs": 162,
+      "answers": 96,
+      "states": 52,
+      "table": {
+        "000": 1,
+        "001": 0,
+        "010": 0,
+        "011": 0,
+        "100": 1,
+        "101": 1,
+        "110": 0,
+        "111": 1
+      },
+      "meanings": [
+        "0   obrať předchozí",
+        "1   zopakuj předposlední"
+      ],
+      "learned": true
+    }
+  ]
+}

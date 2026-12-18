@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-18T17:36:32.953+00:00",
+  "program": "4b64393e0fdd8760b90200d329a5d9989b85ac034a9c21009d305201ebea0918",
+  "fields": "5a336e28a526eb6c0bce6c68217d91058c93257f225ab44ce98617dd2f2a1763",
+  "plan": "b40b46cf75a1ea748235c2c009abebd3aec0e3ebcf047d0fe64d6e4c47f7c48c",
+  "cuts": 97,
+  "distinct": 5,
+  "counts": {
+    "00": 15,
+    "01": 28,
+    "10": 24,
+    "11": 30
+  },
+  "size": 25,
+  "pad": 6,
+  "sha": "bfc2c14e75ec256cf3bfbfbd2db293e4cae8473d75b62a512612975edf7b9231"
+}

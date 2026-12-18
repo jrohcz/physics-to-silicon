@@ -1,0 +1,28 @@
+{
+  "fields": 8,
+  "representatives": {
+    "00": 4,
+    "01": 2,
+    "10": 1,
+    "11": 3
+  },
+  "physical_endpoints": 194,
+  "distinct": 8,
+  "final_counts": [
+    0,
+    0,
+    0,
+    194
+  ],
+  "with_waits": [
+    37,
+    48,
+    39,
+    39,
+    48,
+    39,
+    48,
+    48
+  ],
+  "total": 346
+}

@@ -1,0 +1,30 @@
+{
+  "mode": 1,
+  "score": {
+    "hits": 3,
+    "total": 9,
+    "threshold": false,
+    "operator": false,
+    "qualified": false,
+    "success": null
+  },
+  "physical": {
+    "received": "112222121",
+    "differences": [
+      65,
+      407,
+      -147,
+      -5,
+      -114,
+      -102,
+      472,
+      -288,
+      20
+    ]
+  },
+  "joules": 1608.195,
+  "min_margin": 38,
+  "max_late_us": 288,
+  "seconds": 271.100001,
+  "meeting_sha": "157128d9d10eab0a814537230077f8fb3f4b61bb456ce11c093db68f93d05ea0"
+}

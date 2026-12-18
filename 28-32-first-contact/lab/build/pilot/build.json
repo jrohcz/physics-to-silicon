@@ -1,0 +1,20 @@
+{
+  "label": "pilot",
+  "key": 598934926,
+  "sha256": "2c6bf176ca0a1cb1204ad5fde3b4ae7f3439d46037639c67712c89e4ab69993d",
+  "bytes": 19936,
+  "src": "f3a0b58bdbbd60c287349a075b3358526e1134f6d674f869aa6f5af99def1cc2",
+  "inputs": {
+    "build.py": "fc35625c11df19750487351341e789898c63043075371b1ea39528b279521a83",
+    "origin/boot64_avx.s": "1c3169f89c1dbea7da1e0dafbadce4181a34c17147337f39b8adfc881ff023ad",
+    "origin/udp.inc": "9ca9b0663daaea16660682dc3b2563114c316a8f05f468e932899201108fc4f0",
+    "origin/build_x64_avx.py": "cc3fdff69e4ff081f6a5ef2e0ca62023a71b70b0ccf4d25d3b297ef34d4e2a36",
+    "origin/m92p.inc": "08bbc4186cb5883f4e378770041333e016e175057b40ff8b011f99e58d13d8c4",
+    "wave.h": "96cae346506c8d9be977f6c9a1fe1df6210a472db9aa1574f696a7d08e5ad1be",
+    "land.h": "51cf0723dc32da995bea968973c25cdf0c60da1a7db2bba59aed386d67551377",
+    "thermal.h": "67b0fd40b99efe8ef9b55ffa927d0a1278f609c0bb5734d8ca9f984b50387408",
+    "visit.h": "fe3326722c4bbd6eda4b0eaa0bac3c3814f683f9ac9fcab92be6465d2376d87c",
+    "station.h": "29e5d48d93e43bfebc43dfa28d55db1ce47d2a5f649c384aea88daebac50dfc5"
+  },
+  "clang": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+}

@@ -1,0 +1,46 @@
+{
+  "index": 7,
+  "law": 2,
+  "winners": [
+    53,
+    27
+  ],
+  "masks": [
+    2,
+    11
+  ],
+  "match": [
+    1,
+    0
+  ],
+  "correct_inputs": [
+    4,
+    2
+  ],
+  "from_shore": [
+    886,
+    6,
+    904
+  ],
+  "from_sky": [
+    886,
+    3,
+    904
+  ],
+  "live": {
+    "chosen": 29,
+    "contrary": 2,
+    "pairs": 32,
+    "effect": 0.84375
+  },
+  "echo": {
+    "chosen": 16,
+    "contrary": 16,
+    "pairs": 32,
+    "effect": 0.0
+  },
+  "min_margin": 37,
+  "max_delay_us": 6,
+  "joules": 5700.9924,
+  "seconds": 1084.900562
+}

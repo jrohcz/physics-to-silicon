@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-18T16:43:19.199+00:00",
+  "job": 733550481,
+  "operator": false,
+  "followed": false,
+  "answers": "1111",
+  "max_delay_ms": 10.319,
+  "events": 60,
+  "timing_ok": true
+}

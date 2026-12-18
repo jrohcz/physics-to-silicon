@@ -1,0 +1,7 @@
+# Zkouška čidel před propojením světů
+
+Zapsáno po `rest`, `ripples`, `cool`, `short` a `tune`, před `blind1` a `blind2`. Kalibrace dovolila vybrat okno po začátku aktivity a teprve další běhy prověří tuto volbu. V kalibraci první a druhé jádro znají předem jen svůj rozvrh. Odečet dělá Mini až ze záznamu. Pořadí je pseudonáhodné, nejde o člověka. V dalším pokusu musí číst jádra sama.
+
+Jeden den trvá 1,2 s. Má 16 úseků po 75 ms číslovaných od nuly. První jádro pracuje buď v úseku 1, nebo v úseku 5. Druhé jádro pracuje buď v úseku 9, nebo v úseku 13. Ostatní dobu přerušovaně spí. U každé možné doby začátku porovnáváme **místní teplotní rezervu přijímajícího jádra** ve třech vzorcích po 25 ms, první z nich začíná 25 ms po začátku úseku. Jeden vzorek je součet pěti měření v rozestupu 5 ms. Menší rezerva znamená větší teplo. Určující bude, který ze dvou součtů je menší. Rovnost je neúspěch. Stejné vyhodnocení společného čidla uvádíme pro srovnání.
+
+Dvě nové série po 64 dnech. Semena generátoru Python `random.Random` jsou 174721 a 881297. V každé 16 od každé ze čtyř kombinací. Hranice pro použití místních čidel v uzavřeném běhu je souhrnně alespoň 108 ze 128 správně pro každý směr, žádný zásah pojistky a maximální opoždění vzorkování v každé sérii pod 5 ms. Při neúspěchu se přizná výsledek místního čidla a samostatně prověří společné. Zatím žádný závěr o příčině mimo procesor. Tato zkouška rozhoduje o rozlišitelnosti dvou vlastních zátěží. Rytmus a čtení čidla jsou součástí výzkumné aparatury.

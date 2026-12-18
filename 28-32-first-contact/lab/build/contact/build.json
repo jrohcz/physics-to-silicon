@@ -1,0 +1,21 @@
+{
+  "label": "contact",
+  "key": 415670593,
+  "sha256": "dc08b15d618a649d6b4a22940ae0764e94e2ad3d1e7b489723bc72f3ee5ba0f9",
+  "bytes": 60368,
+  "src": "98cc56bab1eb114942765b90fb44b0c7d111e7f44d4665d6434b0011ece2c4c3",
+  "inputs": {
+    "build.py": "4e85e9a8b80dd71a89e71fc596a9058de4b86ecef1c13827c4fd3c593abf86a2",
+    "origin/boot64_avx.s": "1c3169f89c1dbea7da1e0dafbadce4181a34c17147337f39b8adfc881ff023ad",
+    "origin/udp.inc": "9ca9b0663daaea16660682dc3b2563114c316a8f05f468e932899201108fc4f0",
+    "origin/build_x64_avx.py": "cc3fdff69e4ff081f6a5ef2e0ca62023a71b70b0ccf4d25d3b297ef34d4e2a36",
+    "origin/m92p.inc": "08bbc4186cb5883f4e378770041333e016e175057b40ff8b011f99e58d13d8c4",
+    "wave.h": "96cae346506c8d9be977f6c9a1fe1df6210a472db9aa1574f696a7d08e5ad1be",
+    "land.h": "e9a0c1e33314867e05817e8d150aabb2bf54ff178300f89e35064ba639f53527",
+    "thermal.h": "755205d4d518d72af4991a38bb73bbdfc1a59d955e60172e55eb5ab698f5a9e4",
+    "contest.h": "6289025924ffefa320c16599688d30846bb7c016385043b9287f8215eb2b6466",
+    "visit.h": "3a8f0cec6182f13025d60c1aaec33d7968fe5f2c728e8aa3204e59e128529d21",
+    "station.h": "aa91d73fca27ed36ecb1ae45e3792d5f4b25caee8f33b439c911aac130a96988"
+  },
+  "clang": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+}

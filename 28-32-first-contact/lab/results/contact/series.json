@@ -1,0 +1,771 @@
+{
+  "result": {
+    "blocks": 16,
+    "matched": [
+      16,
+      0
+    ],
+    "inputs": [
+      64,
+      26
+    ],
+    "paired": [
+      16,
+      0
+    ],
+    "p": 1.52587890625e-05,
+    "live": 0.9296875,
+    "echo": 0.0078125,
+    "from_shore": [
+      14280,
+      74,
+      14464
+    ],
+    "from_sky": [
+      14199,
+      81,
+      14464
+    ],
+    "min_margin": 36,
+    "max_late": 258,
+    "passed": true
+  },
+  "records": [
+    {
+      "index": 0,
+      "law": 10,
+      "winners": [
+        110,
+        87
+      ],
+      "masks": [
+        10,
+        2
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        3
+      ],
+      "from_shore": [
+        896,
+        3,
+        904
+      ],
+      "from_sky": [
+        882,
+        5,
+        904
+      ],
+      "live": {
+        "chosen": 30,
+        "contrary": 1,
+        "pairs": 32,
+        "effect": 0.90625
+      },
+      "echo": {
+        "chosen": 17,
+        "contrary": 15,
+        "pairs": 32,
+        "effect": 0.0625
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5699.2209,
+      "seconds": 1084.900434
+    },
+    {
+      "index": 1,
+      "law": 11,
+      "winners": [
+        27,
+        44
+      ],
+      "masks": [
+        11,
+        9
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        3
+      ],
+      "from_shore": [
+        894,
+        5,
+        904
+      ],
+      "from_sky": [
+        892,
+        5,
+        904
+      ],
+      "live": {
+        "chosen": 30,
+        "contrary": 0,
+        "pairs": 32,
+        "effect": 0.9375
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.0
+      },
+      "min_margin": 37,
+      "max_delay_us": 258,
+      "joules": 5698.1759,
+      "seconds": 1084.90191
+    },
+    {
+      "index": 2,
+      "law": 13,
+      "winners": [
+        76,
+        60
+      ],
+      "masks": [
+        13,
+        8
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        2
+      ],
+      "from_shore": [
+        892,
+        6,
+        904
+      ],
+      "from_sky": [
+        884,
+        7,
+        904
+      ],
+      "live": {
+        "chosen": 31,
+        "contrary": 0,
+        "pairs": 32,
+        "effect": 0.96875
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 17,
+        "pairs": 32,
+        "effect": -0.03125
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5697.3826,
+      "seconds": 1084.900177
+    },
+    {
+      "index": 3,
+      "law": 7,
+      "winners": [
+        8,
+        77
+      ],
+      "masks": [
+        7,
+        0
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        893,
+        5,
+        904
+      ],
+      "from_sky": [
+        887,
+        8,
+        904
+      ],
+      "live": {
+        "chosen": 32,
+        "contrary": 2,
+        "pairs": 32,
+        "effect": 0.9375
+      },
+      "echo": {
+        "chosen": 18,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.0625
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5694.887,
+      "seconds": 1084.901361
+    },
+    {
+      "index": 4,
+      "law": 0,
+      "winners": [
+        95,
+        108
+      ],
+      "masks": [
+        0,
+        1
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        3
+      ],
+      "from_shore": [
+        886,
+        4,
+        904
+      ],
+      "from_sky": [
+        887,
+        4,
+        904
+      ],
+      "live": {
+        "chosen": 29,
+        "contrary": 3,
+        "pairs": 32,
+        "effect": 0.8125
+      },
+      "echo": {
+        "chosen": 17,
+        "contrary": 18,
+        "pairs": 32,
+        "effect": -0.03125
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5696.9823,
+      "seconds": 1084.900442
+    },
+    {
+      "index": 5,
+      "law": 12,
+      "winners": [
+        19,
+        43
+      ],
+      "masks": [
+        12,
+        0
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        2
+      ],
+      "from_shore": [
+        895,
+        5,
+        904
+      ],
+      "from_sky": [
+        887,
+        3,
+        904
+      ],
+      "live": {
+        "chosen": 31,
+        "contrary": 1,
+        "pairs": 32,
+        "effect": 0.9375
+      },
+      "echo": {
+        "chosen": 17,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.03125
+      },
+      "min_margin": 36,
+      "max_delay_us": 6,
+      "joules": 5703.1714,
+      "seconds": 1084.900425
+    },
+    {
+      "index": 6,
+      "law": 14,
+      "winners": [
+        12,
+        98
+      ],
+      "masks": [
+        14,
+        0
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        888,
+        7,
+        904
+      ],
+      "from_sky": [
+        884,
+        8,
+        904
+      ],
+      "live": {
+        "chosen": 31,
+        "contrary": 0,
+        "pairs": 32,
+        "effect": 0.96875
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.0
+      },
+      "min_margin": 36,
+      "max_delay_us": 6,
+      "joules": 5708.3295,
+      "seconds": 1084.901474
+    },
+    {
+      "index": 7,
+      "law": 2,
+      "winners": [
+        53,
+        27
+      ],
+      "masks": [
+        2,
+        11
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        2
+      ],
+      "from_shore": [
+        886,
+        6,
+        904
+      ],
+      "from_sky": [
+        886,
+        3,
+        904
+      ],
+      "live": {
+        "chosen": 29,
+        "contrary": 2,
+        "pairs": 32,
+        "effect": 0.84375
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.0
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5700.9924,
+      "seconds": 1084.900562
+    },
+    {
+      "index": 8,
+      "law": 15,
+      "winners": [
+        84,
+        29
+      ],
+      "masks": [
+        15,
+        0
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        0
+      ],
+      "from_shore": [
+        897,
+        1,
+        904
+      ],
+      "from_sky": [
+        876,
+        8,
+        904
+      ],
+      "live": {
+        "chosen": 29,
+        "contrary": 0,
+        "pairs": 32,
+        "effect": 0.90625
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 15,
+        "pairs": 32,
+        "effect": 0.03125
+      },
+      "min_margin": 36,
+      "max_delay_us": 6,
+      "joules": 5702.8523,
+      "seconds": 1084.901005
+    },
+    {
+      "index": 9,
+      "law": 6,
+      "winners": [
+        91,
+        60
+      ],
+      "masks": [
+        6,
+        8
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        895,
+        7,
+        904
+      ],
+      "from_sky": [
+        893,
+        2,
+        904
+      ],
+      "live": {
+        "chosen": 32,
+        "contrary": 1,
+        "pairs": 32,
+        "effect": 0.96875
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 17,
+        "pairs": 32,
+        "effect": -0.03125
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5701.4968,
+      "seconds": 1084.901949
+    },
+    {
+      "index": 10,
+      "law": 9,
+      "winners": [
+        44,
+        74
+      ],
+      "masks": [
+        9,
+        0
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        2
+      ],
+      "from_shore": [
+        892,
+        2,
+        904
+      ],
+      "from_sky": [
+        886,
+        7,
+        904
+      ],
+      "live": {
+        "chosen": 31,
+        "contrary": 2,
+        "pairs": 32,
+        "effect": 0.90625
+      },
+      "echo": {
+        "chosen": 17,
+        "contrary": 15,
+        "pairs": 32,
+        "effect": 0.0625
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5841.6491,
+      "seconds": 1084.901487
+    },
+    {
+      "index": 11,
+      "law": 4,
+      "winners": [
+        114,
+        83
+      ],
+      "masks": [
+        4,
+        15
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        895,
+        4,
+        904
+      ],
+      "from_sky": [
+        882,
+        10,
+        904
+      ],
+      "live": {
+        "chosen": 31,
+        "contrary": 2,
+        "pairs": 32,
+        "effect": 0.90625
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 15,
+        "pairs": 32,
+        "effect": 0.03125
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5705.1316,
+      "seconds": 1084.901915
+    },
+    {
+      "index": 12,
+      "law": 3,
+      "winners": [
+        32,
+        50
+      ],
+      "masks": [
+        3,
+        13
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        890,
+        6,
+        904
+      ],
+      "from_sky": [
+        894,
+        3,
+        904
+      ],
+      "live": {
+        "chosen": 32,
+        "contrary": 1,
+        "pairs": 32,
+        "effect": 0.96875
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.0
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5703.6067,
+      "seconds": 1084.900915
+    },
+    {
+      "index": 13,
+      "law": 8,
+      "winners": [
+        60,
+        96
+      ],
+      "masks": [
+        8,
+        3
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        895,
+        6,
+        904
+      ],
+      "from_sky": [
+        892,
+        2,
+        904
+      ],
+      "live": {
+        "chosen": 32,
+        "contrary": 1,
+        "pairs": 32,
+        "effect": 0.96875
+      },
+      "echo": {
+        "chosen": 16,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": 0.0
+      },
+      "min_margin": 36,
+      "max_delay_us": 6,
+      "joules": 5703.7647,
+      "seconds": 1084.901941
+    },
+    {
+      "index": 14,
+      "law": 1,
+      "winners": [
+        108,
+        84
+      ],
+      "masks": [
+        1,
+        15
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        1
+      ],
+      "from_shore": [
+        896,
+        3,
+        904
+      ],
+      "from_sky": [
+        891,
+        3,
+        904
+      ],
+      "live": {
+        "chosen": 32,
+        "contrary": 0,
+        "pairs": 32,
+        "effect": 1
+      },
+      "echo": {
+        "chosen": 15,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": -0.03125
+      },
+      "min_margin": 37,
+      "max_delay_us": 6,
+      "joules": 5699.3971,
+      "seconds": 1084.900055
+    },
+    {
+      "index": 15,
+      "law": 5,
+      "winners": [
+        20,
+        96
+      ],
+      "masks": [
+        5,
+        3
+      ],
+      "match": [
+        1,
+        0
+      ],
+      "correct_inputs": [
+        4,
+        2
+      ],
+      "from_shore": [
+        890,
+        4,
+        904
+      ],
+      "from_sky": [
+        896,
+        3,
+        904
+      ],
+      "live": {
+        "chosen": 31,
+        "contrary": 1,
+        "pairs": 32,
+        "effect": 0.9375
+      },
+      "echo": {
+        "chosen": 15,
+        "contrary": 16,
+        "pairs": 32,
+        "effect": -0.03125
+      },
+      "min_margin": 36,
+      "max_delay_us": 6,
+      "joules": 5700.1104,
+      "seconds": 1084.900566
+    }
+  ]
+}

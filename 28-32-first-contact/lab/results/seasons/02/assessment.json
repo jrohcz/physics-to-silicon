@@ -1,0 +1,68 @@
+{
+  "index": 2,
+  "period": 48,
+  "phase": 17,
+  "shuffled_first": 1,
+  "n": 240,
+  "source": 1,
+  "from_shore": [
+    1897,
+    11,
+    1920
+  ],
+  "from_sky": [
+    1880,
+    18,
+    1920
+  ],
+  "max_delay_us": 991,
+  "min_margin": 36,
+  "joules": 12138.7361,
+  "seconds": 2304.100946,
+  "shuffled": {
+    "first": 1,
+    "second": 40,
+    "origin_a": [
+      3,
+      0,
+      97
+    ],
+    "origin_b": [
+      13,
+      3,
+      98
+    ],
+    "hits": 143,
+    "duration": 96,
+    "water": "00004102048000200000220480402005040004204020110a22002a010001020405200402000200880811000402008841",
+    "lead_us": 599470,
+    "future_local": 105,
+    "correct": 101,
+    "near_clock_phase": null,
+    "train_detections": 230,
+    "future_detections": 230
+  },
+  "regular": {
+    "first": 17,
+    "second": 34,
+    "origin_a": [
+      3,
+      3,
+      97
+    ],
+    "origin_b": [
+      13,
+      0,
+      98
+    ],
+    "hits": 228,
+    "duration": 48,
+    "water": "00080120000001020000aa010001020400004402000200888800081020010a0040080000100a0080201180010a008040",
+    "lead_us": 599475,
+    "future_local": 234,
+    "correct": 240,
+    "near_clock_phase": 0,
+    "train_detections": 228,
+    "future_detections": 234
+  }
+}

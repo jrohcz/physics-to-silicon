@@ -1,0 +1,45 @@
+{
+  "index": 2,
+  "law": 11,
+  "first": 1,
+  "from_shore": [
+    255,
+    0,
+    256
+  ],
+  "from_sky": [
+    251,
+    2,
+    256
+  ],
+  "min_margin": 37,
+  "max_delay_us": 289,
+  "joules": 1616.345,
+  "seconds": 307.300631,
+  "live": {
+    "word": 1046,
+    "score": 7,
+    "mask": 11,
+    "answers": 51195,
+    "erased": 1,
+    "commit_us": 153600000,
+    "read_us": 153600005,
+    "hits": 16,
+    "blank_hits": 12,
+    "exact": 1,
+    "early_replies": 64
+  },
+  "sham": {
+    "word": 1218,
+    "score": 7,
+    "mask": 3,
+    "answers": 11475,
+    "erased": 0,
+    "commit_us": 307200000,
+    "read_us": 307200005,
+    "hits": 12,
+    "blank_hits": 4,
+    "exact": 0,
+    "early_replies": 64
+  }
+}

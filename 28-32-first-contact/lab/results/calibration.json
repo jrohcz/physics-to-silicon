@@ -1,0 +1,110 @@
+{
+  "rest": {
+    "power_package_w": {
+      "0": 12.09592
+    },
+    "minimum_dts": 27
+  },
+  "ripples": {
+    "power_package_w": {
+      "0": 12.11998,
+      "1": 12.61034,
+      "2": 12.62111
+    },
+    "minimum_dts": 25
+  },
+  "cool": {
+    "power_package_w": {
+      "0": 4.6674,
+      "1": 10.30718,
+      "2": 10.41918
+    },
+    "minimum_dts": 25
+  },
+  "short": {
+    "power_package_w": {
+      "0": 4.66395,
+      "1": 10.3101,
+      "2": 10.39814
+    },
+    "minimum_dts": 26
+  },
+  "tune": {
+    "0local": {
+      "correct": 63,
+      "ties": 0,
+      "mean": 0.84479,
+      "n": 64
+    },
+    "0shared": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 3.17083,
+      "n": 64
+    },
+    "1local": {
+      "correct": 63,
+      "ties": 1,
+      "mean": 0.75417,
+      "n": 64
+    },
+    "1shared": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 5.0,
+      "n": 64
+    }
+  },
+  "blind1": {
+    "0local": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 0.85833,
+      "n": 64
+    },
+    "0shared": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 3.21563,
+      "n": 64
+    },
+    "1local": {
+      "correct": 63,
+      "ties": 0,
+      "mean": 0.83646,
+      "n": 64
+    },
+    "1shared": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 4.9875,
+      "n": 64
+    }
+  },
+  "blind2": {
+    "0local": {
+      "correct": 63,
+      "ties": 0,
+      "mean": 0.98125,
+      "n": 64
+    },
+    "0shared": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 3.58229,
+      "n": 64
+    },
+    "1local": {
+      "correct": 62,
+      "ties": 1,
+      "mean": 0.67083,
+      "n": 64
+    },
+    "1shared": {
+      "correct": 64,
+      "ties": 0,
+      "mean": 5.60104,
+      "n": 64
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "count": 149057,
+  "peak": 15,
+  "peaks": [
+    15,
+    13,
+    10,
+    7,
+    4,
+    9
+  ],
+  "histogram": [
+    [
+      52912,
+      291,
+      629,
+      4,
+      48,
+      144,
+      294,
+      1678,
+      642,
+      44,
+      91,
+      33,
+      53,
+      14,
+      461,
+      112,
+      8086
+    ],
+    [
+      13763,
+      29,
+      114,
+      0,
+      14,
+      27,
+      42,
+      439,
+      120,
+      4,
+      16,
+      3,
+      5,
+      2,
+      129,
+      22,
+      1655
+    ],
+    [
+      1358,
+      0,
+      3,
+      0,
+      1,
+      1,
+      0,
+      37,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      1,
+      117
+    ],
+    [
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      57857,
+      0,
+      5,
+      0,
+      0,
+      56,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3199,
+      4416
+    ]
+  ],
+  "meanings": [
+    16,
+    15,
+    8,
+    2,
+    1,
+    5
+  ],
+  "valid": 57450,
+  "full_sha": "3da3a0160304e5fa20c7e37239cebebe33b8330bc2c29110353bac95ce145662",
+  "representatives": [
+    "0000",
+    "02b8",
+    "0600",
+    "31ba",
+    "a003",
+    "14b2",
+    "a000",
+    "00b0",
+    "0089",
+    "60b9",
+    "20c9",
+    "20b9",
+    "04d9",
+    "14b9",
+    "0009",
+    "00b9"
+  ],
+  "memory": {
+    "unbounded": 5192,
+    "5": 558,
+    "4": 1273,
+    "3": 979,
+    "6": 81,
+    "7": 3
+  },
+  "witnesses": 5192,
+  "best": {
+    "word": "0039",
+    "stem": "B",
+    "loop": "FB",
+    "tail": ""
+  },
+  "examples": {
+    "unbounded": "0039",
+    "5": "0079",
+    "4": "00b8",
+    "3": "0409",
+    "6": "04b8",
+    "7": "a66f"
+  },
+  "sha": "581703e2a0d97229304171da2bdf6db133a01d1f17b20733c3c95d50e9391780",
+  "seed": 3309861898,
+  "fields": 294912,
+  "checked": 18414,
+  "events": [
+    257,
+    258,
+    258,
+    250
+  ],
+  "input": "BFBBFBFBBBBFBBBBBFBFBBFBBFFFBBBBFFBBBFBBFBFFBFBBBBBFFFFFBFFBBFBFBBFBFBFFBFFBBFFBFBFBFBBFFFBBFFFBFFBFFFFBFFFBFFBFFBBFFFBFBFFBBBFBFFBBFBBFBFFFBFBBFBBFBBFFFFFBBBBFFBFBBFBFBBBFFBBFBBBFBFFFBBFBBFBFBFBBBBFBBBFBBBBBFBBFFFFBFBFFBFBBBFFBFFBBBBBFFFBBBBFFFFBBFBBFBBFFBFFFBFFBFBFBFFFBBFFBBFBFFFFBBBFFFBFFFBFFBFFBFFBFBFFFBBFBBFFBFBFFFBBBFBFBFBBFBFFBFBBBFBBBBBBBFBBBBBBFBFBFFFBFBBBFFBFBBBBBFFFFFFBBFBFBFFFFBBBBFBBBFBBFBBBFBBFBBBFFFFBBFBBFBFBBBFBBFFBBFBBFFFBFFBBFBBBFFBFFFFBFBBFFFBBBBFFFFBBBFBBBFFBBFFFBFFFFFBFBFFBBBBBFFFBFFBBFFFFFFBBFFFFBFBBBFFFFFFFBBFFFFFFFFFBBFFBBBFFFBBBBBBBBFBBBFBBFBBBFFFBFFBFBFFBBBBFFBFFBFBBBBFBBFBBBBBFFFFBBFBBBFBFBFFBBFFBFFFBBBFBBBFFFFBBBBFBBBBFFBFBBFBBFFFBFBFFFFFBBBFBFBFBFBFFBFFBBFBFBFBFBBFFFFFFFFFFBFFFBBFBBFFFBFFFFFFBBBBBBFFBFFBBBFBBBBBFBBFBBFBFFBFBFBFBBBFFFBFBFBFFBFBFBBFFFFFFBFBBBFBFBFBBFBBBFBFFFFFFFFFFFBBBFBBBFBBFBFBFBFBBBBBFBFBBFBFBFFBBBFFFFBFBFFBBBFFFBFFFFBBBFBFBBFBFBFFBFFFFFBBFFFBBFFFBBBBBFFFFBFFFFBFBFFBFBBFBBBBBFFFFFFFBBFBBFBFFBBFFFFFBBFFBBBFFFFFFBFFBBFBBBFFFBFBBFFBBFFFFBFBBBBBBBBBBBBBFBBFBFBBFFBFBB",
+  "streams": [
+    {
+      "program": "0000",
+      "rule": "0000",
+      "answers": 1023,
+      "trace": "cbe2b9b7c7d4d7f66540193c237be075a31a486048e05479d10fbfbe73661046",
+      "first": "00000000000000000000000000000000"
+    },
+    {
+      "program": "02b8",
+      "rule": "0001",
+      "answers": 1023,
+      "trace": "86aa729b6d5ed03465a925ae85e9775d8b8b1426387bf207c7fd5b1e0723fb56",
+      "first": "00000000000000000000000001100000"
+    },
+    {
+      "program": "0600",
+      "rule": "0010",
+      "answers": 1023,
+      "trace": "f450f8d70e32e3d1ad8711e98fba630028c77c8740424938e6334e92be83ff4b",
+      "first": "01001010000100000101001000010000"
+    },
+    {
+      "program": "31ba",
+      "rule": "0011",
+      "answers": 1023,
+      "trace": "97f8820601ddd30e5863774176222616e7ce145004ea90f68e842e7963658631",
+      "first": "01001010000100000101001001110000"
+    },
+    {
+      "program": "a003",
+      "rule": "0100",
+      "answers": 1023,
+      "trace": "afd11af91bf905dcf6178b2e42b310c308ef9eca58ee73f7bdc1031962f03b0f",
+      "first": "10010100001000001010010010000001"
+    },
+    {
+      "program": "14b2",
+      "rule": "0101",
+      "answers": 1023,
+      "trace": "20421384c8d5ff92d224cf3a01b78f49617d52f34904c8850344714127cb88ca",
+      "first": "10010100001000001010010011100001"
+    },
+    {
+      "program": "a000",
+      "rule": "0110",
+      "answers": 1023,
+      "trace": "c42636d31a79cbbd372f85192f1925f7bbceec2cafea0586cfca20c42bd1704c",
+      "first": "11011110001100001111011010010001"
+    },
+    {
+      "program": "00b0",
+      "rule": "0111",
+      "answers": 1023,
+      "trace": "fa38d526f9a8379422d829e9e8e46d4068b31cace1253d1d7fba8e71640d1f05",
+      "first": "11011110001100001111011011110001"
+    },
+    {
+      "program": "0089",
+      "rule": "1000",
+      "answers": 1023,
+      "trace": "f7d6a7ccbcd52894d40dbeb090f90f8fad95b38bb75f5fd61891800d9b5968ef",
+      "first": "00100001110011110000100100001110"
+    },
+    {
+      "program": "60b9",
+      "rule": "1001",
+      "answers": 1023,
+      "trace": "19711fb10d50b6b6b6a838c19a12f67c789adb480997fd7b3e4f3ca999cb4844",
+      "first": "00100001110011110000100101101110"
+    },
+    {
+      "program": "20c9",
+      "rule": "1010",
+      "answers": 1023,
+      "trace": "ad433079144df87f2621af89c84c45eb01a61224d1cb0defb0861096647abaaf",
+      "first": "01101011110111110101101100011110"
+    },
+    {
+      "program": "20b9",
+      "rule": "1011",
+      "answers": 1023,
+      "trace": "f31128878799c2fbce4e74c030189f5d2b1777c154a6abcda75f6ded71c38965",
+      "first": "01101011110111110101101101111110"
+    },
+    {
+      "program": "04d9",
+      "rule": "1100",
+      "answers": 1023,
+      "trace": "468d7b9a4431f92368f8d20af0dc5447521e311d8dcd98f7f65961d8c19cf463",
+      "first": "10110101111011111010110110001111"
+    },
+    {
+      "program": "14b9",
+      "rule": "1101",
+      "answers": 1023,
+      "trace": "2b25750f161d9ffb3c770598323e80004a659ba1157e0ac27673bab8bec58446",
+      "first": "10110101111011111010110111101111"
+    },
+    {
+      "program": "0009",
+      "rule": "1110",
+      "answers": 1023,
+      "trace": "b56a57f3216627ec3244736b0395a1e2c5c06917acd58c9c87a505a7719bf5c6",
+      "first": "11111111111111111111111110011111"
+    },
+    {
+      "program": "00b9",
+      "rule": "1111",
+      "answers": 1023,
+      "trace": "db7f52cc73faae33856f1e03ad7992a2f5ed49b9ed8016dd9fe693ea092d357f",
+      "first": "11111111111111111111111111111111"
+    },
+    {
+      "program": "60bd",
+      "rule": "0001",
+      "answers": 1023,
+      "trace": "8e638458264d747b92545b35cf91eafc24c997d0dba1c5e230072cd65cbdd3de",
+      "first": "00000000000000000000000001100000"
+    },
+    {
+      "program": "50bd",
+      "rule": "0111",
+      "answers": 1023,
+      "trace": "253503ed952ab8c42129db4566c63994436e46c2623d5d80f6c2da1400100553",
+      "first": "11011110001100001111011011110001"
+    }
+  ],
+  "proof": {
+    "states": 92,
+    "edges": 184,
+    "programs": 18
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "index": 4294967295,
+  "law": 6,
+  "train": 8,
+  "n": 8,
+  "rhythms": 619,
+  "pairs": 383161,
+  "keys": [
+    56,
+    3401
+  ],
+  "words": [
+    "....LD.D...LL.LD",
+    "..LLL......D.LDD"
+  ],
+  "hex": "006201460540021a",
+  "score": 8,
+  "ties": 1124,
+  "all_inputs": 18,
+  "from_shore": [
+    7,
+    1,
+    8
+  ],
+  "from_sky": [
+    17,
+    0,
+    18
+  ],
+  "examples": [
+    8,
+    0,
+    8
+  ],
+  "on_received": 5,
+  "correct_water": 5,
+  "received": 4,
+  "erased": 3,
+  "onebit": 8,
+  "freeze_lead": 99994,
+  "reply_lead": 74998,
+  "max_delay_us": 6,
+  "min_margin": 35,
+  "joules": 169.3838,
+  "seconds": 33.701425
+}

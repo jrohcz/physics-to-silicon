@@ -1,0 +1,48 @@
+{
+  "sha": "7e72e90b0a9bd5791f27ff59ea8a640b67f3cf2ffe8fb97f1ac8a2734d32b921",
+  "shore": "efbbebfe37ef59ef",
+  "family": 6,
+  "step": 367,
+  "branches": {
+    "selection": {
+      "best": {
+        "14": 26,
+        "15": 81,
+        "16": 21
+      },
+      "full": 21
+    },
+    "drift": {
+      "best": {
+        "11": 13,
+        "12": 84,
+        "13": 30,
+        "14": 1
+      },
+      "full": 0
+    },
+    "redraw": {
+      "best": {
+        "11": 2,
+        "12": 88,
+        "13": 33,
+        "14": 5
+      },
+      "full": 0
+    }
+  },
+  "tests": {
+    "drift": {
+      "yes": 21,
+      "no": 0,
+      "p": 4.76837158203125e-07
+    },
+    "redraw": {
+      "yes": 21,
+      "no": 0,
+      "p": 4.76837158203125e-07
+    }
+  },
+  "accepted_moves": 48,
+  "initial": "de7bcffa7fed3feb"
+}

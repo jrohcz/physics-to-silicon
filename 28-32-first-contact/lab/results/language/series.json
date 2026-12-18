@@ -1,0 +1,388 @@
+{
+  "result": {
+    "n": 768,
+    "on_received": 764,
+    "correct_water": 746,
+    "received": 735,
+    "erased": 358,
+    "onebit": 613,
+    "exact": 7,
+    "checks": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "passed": true
+  },
+  "records": [
+    {
+      "index": 0,
+      "law": 7,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        2406,
+        4037
+      ],
+      "words": [
+        ".....LLL.L..DD.D",
+        "L.D.DL....D...LL"
+      ],
+      "hex": "001510a248900805",
+      "score": 62,
+      "ties": 1,
+      "all_inputs": 31,
+      "from_shore": [
+        94,
+        2,
+        96
+      ],
+      "from_sky": [
+        158,
+        2,
+        162
+      ],
+      "examples": [
+        63,
+        0,
+        64
+      ],
+      "on_received": 92,
+      "correct_water": 89,
+      "received": 87,
+      "erased": 41,
+      "onebit": 76,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 34,
+      "joules": 1394.4811,
+      "seconds": 273.700854
+    },
+    {
+      "index": 1,
+      "law": 2,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        970,
+        2406
+      ],
+      "words": [
+        "........LL.DDDLL",
+        ".....LLL.L..DD.D"
+      ],
+      "hex": "000052a5001510a2",
+      "score": 62,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        95,
+        1,
+        96
+      ],
+      "from_sky": [
+        157,
+        0,
+        162
+      ],
+      "examples": [
+        63,
+        1,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 91,
+      "received": 90,
+      "erased": 41,
+      "onebit": 75,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 35,
+      "joules": 1385.7073,
+      "seconds": 273.700322
+    },
+    {
+      "index": 2,
+      "law": 0,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        965,
+        2406
+      ],
+      "words": [
+        ".......LL.DD.LLD",
+        ".....LLL.L..DD.D"
+      ],
+      "hex": "00014a16001510a2",
+      "score": 62,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        94,
+        1,
+        96
+      ],
+      "from_sky": [
+        159,
+        1,
+        162
+      ],
+      "examples": [
+        63,
+        1,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 95,
+      "received": 93,
+      "erased": 51,
+      "onebit": 77,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 36,
+      "joules": 1385.3457,
+      "seconds": 273.70013
+    },
+    {
+      "index": 3,
+      "law": 5,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        2409,
+        965
+      ],
+      "words": [
+        "..L..L.L..DD.D.L",
+        ".......LL.DD.LLD"
+      ],
+      "hex": "04110a2100014a16",
+      "score": 61,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        95,
+        0,
+        96
+      ],
+      "from_sky": [
+        161,
+        0,
+        162
+      ],
+      "examples": [
+        64,
+        0,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 96,
+      "received": 95,
+      "erased": 42,
+      "onebit": 78,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 35,
+      "joules": 1389.6559,
+      "seconds": 273.700882
+    },
+    {
+      "index": 4,
+      "law": 6,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        970,
+        2409
+      ],
+      "words": [
+        "........LL.DDDLL",
+        "..L..L.L..DD.D.L"
+      ],
+      "hex": "000052a504110a21",
+      "score": 59,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        96,
+        0,
+        96
+      ],
+      "from_sky": [
+        159,
+        0,
+        162
+      ],
+      "examples": [
+        60,
+        1,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 96,
+      "received": 96,
+      "erased": 47,
+      "onebit": 76,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 36,
+      "joules": 1392.6961,
+      "seconds": 273.70175
+    },
+    {
+      "index": 5,
+      "law": 4,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        965,
+        2409
+      ],
+      "words": [
+        ".......LL.DD.LLD",
+        "..L..L.L..DD.D.L"
+      ],
+      "hex": "00014a1604110a21",
+      "score": 60,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        96,
+        0,
+        96
+      ],
+      "from_sky": [
+        157,
+        4,
+        162
+      ],
+      "examples": [
+        62,
+        0,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 92,
+      "received": 92,
+      "erased": 49,
+      "onebit": 76,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 36,
+      "joules": 1383.3436,
+      "seconds": 273.70012
+    },
+    {
+      "index": 6,
+      "law": 1,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        2409,
+        970
+      ],
+      "words": [
+        "..L..L.L..DD.D.L",
+        "........LL.DDDLL"
+      ],
+      "hex": "04110a21000052a5",
+      "score": 59,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        93,
+        2,
+        96
+      ],
+      "from_sky": [
+        160,
+        1,
+        162
+      ],
+      "examples": [
+        62,
+        0,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 95,
+      "received": 92,
+      "erased": 33,
+      "onebit": 83,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 37,
+      "joules": 1382.8701,
+      "seconds": 273.70063
+    },
+    {
+      "index": 7,
+      "law": 3,
+      "train": 64,
+      "n": 96,
+      "rhythms": 619,
+      "pairs": 383161,
+      "keys": [
+        2406,
+        970
+      ],
+      "words": [
+        ".....LLL.L..DD.D",
+        "........LL.DDDLL"
+      ],
+      "hex": "001510a2000052a5",
+      "score": 63,
+      "ties": 1,
+      "all_inputs": 32,
+      "from_shore": [
+        94,
+        1,
+        96
+      ],
+      "from_sky": [
+        160,
+        0,
+        162
+      ],
+      "examples": [
+        63,
+        0,
+        64
+      ],
+      "on_received": 96,
+      "correct_water": 92,
+      "received": 90,
+      "erased": 54,
+      "onebit": 72,
+      "freeze_lead": 99975,
+      "reply_lead": 74998,
+      "max_delay_us": 6,
+      "min_margin": 36,
+      "joules": 1384.2014,
+      "seconds": 273.701004
+    }
+  ]
+}

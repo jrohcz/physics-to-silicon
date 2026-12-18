@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>From stone to rain · 28 + 32</title>
+<style>
+:root{color-scheme:light;--ink:#172e32;--paper:#f6f5ee;--teal:#08665d;--line:#c7cfc9;--muted:#465d61;--sand:#f5be5d;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,-apple-system,sans-serif}
+main{width:min(920px,94%);margin:0 auto;padding:24px 12px 44px}
+header,.row,.chips,.legend,.read,.stepper{display:flex;align-items:center;gap:10px}
+header,.row,.read{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding-bottom:12px}
+.kicker,.sub,legend{font:600 12px/1.4 var(--mono);letter-spacing:.085em;text-transform:uppercase}
+h1{font:normal clamp(40px,6.6vw,72px)/1.07 Georgia,serif;letter-spacing:-.05em;margin:19px 0 8px}
+p{margin:.5em 0;max-width:76ch}p.lead{font-size:clamp(16px,2vw,19px);max-width:77ch;margin:0 0 24px}
+button,input{color:inherit;font:inherit;accent-color:var(--teal)}
+button,.entry{border:1px solid #97a8a4;background:transparent;border-radius:7px;min-height:40px;padding:6px 12px}
+button{cursor:pointer;min-width:42px}
+button:disabled{opacity:.42;cursor:default}
+button:hover:enabled{background:#e2ece4}
+button[aria-pressed=true],button[aria-pressed=true]:hover{background:var(--ink);border-color:var(--ink);color:white}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b55612;outline-offset:3px}
+#lang{font-size:14px;min-height:34px}
+.settings{display:grid;grid-template-columns:1fr .85fr 1.2fr;gap:24px;align-items:center;padding:17px 0;border-block:1px solid var(--line)}
+fieldset{padding:0;margin:0;border:0;min-width:0}
+legend,.sub{color:var(--muted);padding:0;margin-bottom:8px}
+.chips{gap:6px;flex-wrap:wrap;font-family:var(--mono)}
+#past button{flex:1}
+.lift{text-align:center}
+.pair{font:600 20px/1.3 var(--mono);display:flex;align-items:center;justify-content:center;gap:11px;min-height:40px}
+#bits{background:var(--sand);padding:4px 10px;border-radius:6px}
+.entry{background:white;font:18px var(--mono);width:100%;letter-spacing:.055em}
+#warning{color:#932f0b;font-size:14px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,5vw,58px);padding:20px 0 12px}
+article{min-width:0}
+h2{font:normal clamp(24px,3vw,34px)/1.1 Georgia,serif;letter-spacing:-.035em;margin:0}
+small,footer,summary{font-size:14px;color:var(--muted)}
+.symbol{font:13px var(--mono);color:var(--muted)}
+.bay{display:grid;gap:3px;grid-template-columns:repeat(8,1fr);margin:14px auto 10px;width:min(100%,274px)}
+.bay i{display:block;position:relative;aspect-ratio:1;border-radius:3px;background:#dfe6df}
+i.rock{background:#263e42}
+i.v1{border-radius:50%;background:#03766c}
+i.v2{background:#8ac6bd}
+i.v3{background:#bbdad1}
+.bay .site{box-shadow:0 0 0 2px var(--ink);z-index:1}
+.site:before{content:"";position:absolute;inset:23%;border-radius:50%;background:#ffd46b;box-shadow:0 0 0 1px #674313}
+.read{margin:8px 0 4px;gap:6px;font-size:14px}
+.read strong{font:600 20px var(--mono);color:var(--teal)}
+.seq{display:flex;flex-wrap:wrap;margin-top:8px;gap:2px;font:18px/1.5 var(--mono)}
+.seq span{width:1.25em;text-align:center;border-radius:4px}
+.seq .here{background:var(--sand);font-weight:bold}.seq .later{color:#607773;background:#e6ebe4}
+.legend{flex-wrap:wrap;justify-content:center;color:var(--muted);font-size:13px;gap:8px 20px;margin:6px 0 18px}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px}
+.legend .mark{border:1px solid #674313;background:#ffd46b;border-radius:50%}
+.stepper{border-top:1px solid var(--line);padding-top:16px}
+#step{width:100%;min-width:40px;margin-inline:0;cursor:pointer;height:36px}
+#which{font:600 14px var(--mono);white-space:nowrap;min-width:62px;text-align:right}
+#result{color:white;background:var(--teal);display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:7px;padding:12px 16px;margin:14px 0 8px;flex-wrap:wrap}
+#result.bad{background:#922d21}
+#again{font:600 18px var(--mono);letter-spacing:.04em}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-size:16px;font-weight:600}
+details p{font-size:15px}
+footer{padding-top:14px}
+@media(min-width:681px) and (max-width:1020px){
+.cards .row{flex-direction:column;align-items:flex-start;gap:4px}
+}
+@media(min-width:1021px){.symbol{font-size:12px;white-space:nowrap}}
+@media(max-width:680px){
+main{padding:15px 4px 30px}.settings{grid-template-columns:1fr 1fr;gap:14px 8px}.settings fieldset:last-child{grid-column:span 2}
+#past button{padding:5px 7px;min-width:30px}
+#lang{min-width:max-content}h1{font-size:clamp(33px,9vw,54px)}
+.kicker{font-size:11px}.sub,legend{font-size:10px;letter-spacing:.035em}
+.pair{gap:6px;font-size:17px}#bits{padding:5px}
+.cards{gap:16px;padding-top:16px}
+.cards .row{flex-direction:column;align-items:flex-start;gap:3px}
+.symbol{font-size:11px;letter-spacing:-.03em}.bay{gap:2px;margin:9px auto}.bay i{border-radius:2px}.bay .v1{border-radius:50%}
+.read{font-size:12px}.seq{gap:1px;font-size:14px}.seq span{width:1.12em}
+.legend{justify-content:flex-start;gap:6px 14px}.stepper{gap:7px}
+#result{font-size:14px;gap:6px 14px}#again{font-size:16px}
+}
+@media(max-width:382px){.cards h2{min-height:2.2em;display:flex;align-items:flex-end}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="kicker" data-t="label">First contact · 28 + 32</div><button type="button" id="lang">Česky</button></header>
+<h1 data-t="title">From stone to rain</h1>
+<p class="lead" data-t="intro"></p>
+<div class="settings">
+  <fieldset><legend data-t="before"></legend><div class="chips" id="past">
+    <button data-start="0" aria-pressed="true">0</button><button data-start="1" aria-pressed="false">1</button>
+    <button data-start="00" aria-pressed="false">00</button><button data-start="" id="empty" aria-pressed="false">∅</button>
+  </div></fieldset>
+  <div class="lift"><div class="sub" data-t="sent"></div><div class="pair"><span id="bits"></span><span aria-hidden="true">→</span><span id="prep"></span></div></div>
+  <fieldset><legend><label for="questions" data-t="after"></label></legend>
+    <input class="entry" id="questions" value="11111111" inputmode="numeric" maxlength="48" autocomplete="off" spellcheck="false" aria-describedby="warning">
+  </fieldset>
+</div>
+<p role="alert" id="warning" hidden></p>
+<div class="cards">
+  <article>
+    <div class="row"><h2 data-t="stone"></h2><span class="symbol" id="route"></span></div>
+    <div class="bay" id="left" role="img"></div>
+    <div class="read"><span data-t="leftProbe"></span><strong id="lb"></strong></div>
+    <div class="seq" id="stoneOut"></div>
+  </article>
+  <article>
+    <div class="row"><h2 data-t="water"></h2><span class="symbol" id="word"></span></div>
+    <div class="bay" id="right" role="img"></div>
+    <div class="read"><span data-t="rightProbe"></span><strong id="rb"></strong></div>
+    <div class="seq" id="rainOut"></div>
+  </article>
+</div>
+<div class="legend">
+<span><i class="rock"></i><bdi data-t="rock"></bdi></span><span><i class="v1"></i><bdi data-t="crest"></bdi></span>
+<span><i class="v2"></i><i class="v3"></i><bdi data-t="rest"></bdi></span><span><i class="mark"></i><bdi data-t="probe"></bdi></span>
+</div>
+<div class="stepper">
+<button type="button" id="prev">←</button><input id="step" type="range" min="1" max="8" value="1"><button type="button" id="next">→</button>
+<output for="step" id="which"></output>
+</div>
+<div id="result" role="status"><span id="agree"></span><span><span id="save" data-t="save"></span> <b id="again"></b></span></div>
+<details><summary data-t="how"></summary><p data-t="explain"></p><p data-t="explain2"></p></details>
+<details><summary data-t="error"></summary><p data-t="mistake"></p></details>
+<footer data-t="foot"></footer>
+<noscript>Enable JavaScript to run the two local simulations.</noscript>
+</main>
+<script id="model">
+"use strict";
+// The lab data used here is the eight-byte rhythm in results/language/00.
+// Both players compute new fields. No answer strings or state transition table.
+const coast = ['....#...', '.##..#.#', '....#...', '...#..##',
+               '#.......', '..#.#...', '..#...#.', '....#...'].join('');
+const calm = () => Array.from(coast, c => c === '#' ? -1 : 0);
+const near = Array.from({length:64}, (_,i) => Array.from({length:64},(_,j) => j)
+  .filter(j => Math.abs(i%8-j%8) + Math.abs((i>>3)-(j>>3)) === 1));
+const program = '001510a248900805';
+const moves = Array.from(program,h => '.LD?'[parseInt(h,16)>>2] + '.LD?'[parseInt(h,16)&3]).join('');
+const words = ['BFBBF','FB'];
+const setup = ['FFB','BBB','FBF','BBF'];
+const phase = '8d54';
+function tick(field, graph=near, source=-1) {
+  return field.map((v,i) => v<0 ? -1 : v>0 ? (v+1)%4 :
+    Number(i === source || graph[i].some(j => field[j] === 1)));
+}
+function move(field,step) {
+  let a = 27, b = step === 'L' ? 26 : 35;
+  if (field[b] === -1) [a,b]=[b,a];
+  if (field[a] !== -1 || field[b] < 0) throw Error('Stone off course');
+  const copy=field.slice();
+  copy[a]=0; copy[b]=-1;
+  return tick(copy,near,a);
+}
+function walk(field,seq) {
+  for (const c of seq) field = c === '.' ? tick(field) : move(move(field,c),c);
+  return field;
+}
+function startStone() {
+  let v=calm();
+  const path={11:'D',24:'D',36:'L',41:'L'};
+  for(let t=0;t<55;t++) v=path[t] ? move(v,path[t]) : tick(v,near,t===0 || t===4 ? 1 : -1);
+  return walk(v,('LLDLLLLLDLLD'+'.'.repeat(7)).repeat(2)+'.DD.LLL.D'+'.'.repeat(31));
+}
+function askStone(v,x) {
+  const view=walk(v,'L..L..L.L'+'.'.repeat(33)+moves.slice(16*x,16*x+16));
+  return {view, bit:Number(view[59]===1), next:walk(view,'.'.repeat(31))};
+}
+// At a day boundary the four 16-site rings have returned to their initial
+// phases. A new inlet string can be attached without changing the bay.
+function rain(v,weather) {
+  const g=near.map(a=>a.slice());
+  let all=v.slice();
+  [40,23,45,18].forEach((site,k)=>{
+    const start=all.length;
+    g[site].push(start);
+    for(let i=0;i<16;i++) {
+      g.push([start+(i+15)%16,start+(i+1)%16]);
+      const age=(-parseInt(phase[k],16)-i)&15;
+      all.push(age<3 ? age+1 : 0);
+    }
+  });
+  const n=weather.length*16;
+  for(let k=0;k<2;k++){
+    const start=all.length;
+    g[[1,5][k]].push(start,start+12);
+    for(let i=0;i<n;i++){
+      const links=[];
+      if(i) links.push(start+i-1);
+      if(i+1<n) links.push(start+i+1);
+      g.push(links);
+      const age=i%16-12;
+      all.push(weather[i>>4]==='BF'[k] && age>=0 && age<3 ? age+1 : 0);
+    }
+  }
+  for(let i=0;i<n;i++) all=tick(all,g);
+  return all.slice(0,64);
+}
+function askRain(v,x) {
+  const view=rain(v,words[x]);
+  return {view,bit:Number(view[21]!==1),next:view};
+}
+const pair=(v,ask)=>String(ask(v,0).bit)+ask(v,1).bit;
+function trace(prefix,suffix) {
+  let s=startStone();
+  for(const x of prefix) s=askStone(s,+x).next;
+  // The receiving side only gets these two answers as variable history.
+  const bits=pair(s,askStone), prep=setup[parseInt(bits,2)];
+  let r=rain(calm(),prep);
+  const frames=[];
+  for(const x of suffix){
+    const a=askStone(s,+x), b=askRain(r,+x);
+    s=a.next; r=b.next;
+    frames.push({a,b,q:x});
+  }
+  return {bits,prep,frames};
+}
+</script>
+<script>
+"use strict";
+const copy={
+  en:{
+    label:'First contact · 28 + 32',title:'From stone to rain',
+    intro:'Start with 0. Then switch to 1 and keep the next eight questions unchanged. The answers flip. Only two bits of the past reach the rain.',
+    before:'Opening questions',sent:'Two bits → rain',after:'Next questions · 1–48 bits',empty:'No opening question',
+    stone:'Moving stone',water:'Fixed shore',leftProbe:'D8 · wavefront?',rightProbe:'F3 · no wavefront?',
+    rock:'Stone',crest:'Wavefront',rest:'Recovering',probe:'Read here',prev:'Previous question',next:'Next question',step:'Question after the handoff',
+    save:'After step',yes:'answers match',no:'answers differ',warn:'Enter 1 to 48 questions using only 0 and 1.',
+    how:'What do the two bits mean?',
+    explain:'The first tells you how the stone would answer 0. The second tells you how it would answer 1 at that same moment. We probe two separate copies. Choose ∅ for an empty history. The left grid keeps its history. The right grid starts from calm water and receives only the pair.',
+    explain2:'Each side already knows the rules. Three days of rain prepare the right grid. B and F are two inlets. Each 0 adds BFBBF and each 1 adds FB. The left grid instead moves the stone left and back (L), down and back (D) or waits (·). Step through the questions to see the grids when each answer is read. The highlighted bit belongs to that step.',
+    error:'Where is the mistake?',
+    mistake:'Select ∅ and enter 1111. The first run on the Lenovo learned to answer 0101. The intended rule requires 0 on the fourth question. The rain repeats the same wrong answer. In the 96 recorded test questions the two systems agreed even on the four errors.',
+    foot:'Offline simulation · Run 00 · Stone 001510a248900805 · Rain 8d54. The live temperature measurements are in the lab archive. No sensor is read here.'
+  },
+  cs:{
+    label:'První kontakt · 28 + 32',title:'Od kamene k dešti',
+    intro:'Začni nulou. Pak ji změň na jedničku a dalších osm otázek nech stejných. Odpovědi se obrátí. Do deště se z minulosti přenesly jen dva bity.',
+    before:'Začátek rozhovoru',sent:'Dva bity → déšť',after:'Další otázky · 1 až 48 bitů',empty:'Bez úvodní otázky',
+    stone:'Pohyblivý kámen',water:'Pevné pobřeží',leftProbe:'D8 · je tu čelo?',rightProbe:'F3 · chybí čelo?',
+    rock:'Kámen',crest:'Čelo vlny',rest:'Dozvuk',probe:'Místo čtení',prev:'Předchozí otázka',next:'Další otázka',step:'Otázka po přenosu',
+    save:'Po kroku',yes:'· shoda',no:'· rozdíl',warn:'Zadej 1 až 48 otázek pomocí nul a jedniček.',
+    how:'Co znamenají ty dva bity?',
+    explain:'První říká, jak by kámen odpověděl na nulu. Druhý říká, co by ve stejném okamžiku odpověděl na jedničku. Zkoušíme to na dvou kopiích. Znak ∅ znamená prázdnou minulost. Vlevo necháme původní vodu. Vpravo začínáme v klidu a předáme pouze dvojici odpovědí.',
+    explain2:'Obě strany už znají pravidla. Vpravo připraví hladinu tři dny deště. B a F jsou dva přítoky. Nula přidá BFBBF, jednička FB. Vlevo se kámen pohybuje doleva a zpět (L), dolů a zpět (D) nebo čeká (·). Posuvníkem se podívej na obě hladiny v okamžiku odečtu. Zvýrazněný bit je odpověď na vybranou otázku.',
+    error:'Kde je ten omyl?',
+    mistake:'Zvol ∅ a zadej 1111. V prvním běhu se Lenovo naučilo odpovědět 0101. Podle zamýšleného pravidla měla na čtvrtou otázku přijít nula. Déšť opakuje stejnou chybu. U 96 zaznamenaných testovacích otázek se obě odpovědi shodly i ve všech čtyřech omylech.',
+    foot:'Místní simulace · Běh 00 · Kámen 001510a248900805 · Déšť 8d54. Skutečná teplotní měření jsou v archivu. Tato ukázka nepoužívá žádná čidla.'
+  }
+};
+const el=id=>document.getElementById(id);
+const show=(id,s)=>{el(id).textContent=s};
+let lang=navigator.language.toLowerCase().startsWith('cs') ? 'cs':'en';
+let before='0',demo=null;
+function translate() {
+  const d=copy[lang];
+  document.documentElement.lang=lang;
+  document.title=d.title+' · 28 + 32';
+  show('lang',lang==='cs'?'English':'Česky');
+  document.querySelectorAll('[data-t]').forEach(n=>{n.textContent=d[n.dataset.t]});
+  for(const id of ['empty','prev','next','step']) el(id).setAttribute('aria-label',d[id]);
+  el('empty').title=d.empty;
+  show('warning',d.warn);
+}
+function grid(id,field,probe,label){
+  const n=el(id);
+  n.replaceChildren();
+  n.setAttribute('aria-label',label);
+  field.forEach((v,i)=>{
+    const cell=document.createElement('i');
+    cell.className=(v<0?'rock':'v'+v)+(probe===i?' site':'');
+    cell.title='ABCDEFGH'[i%8]+(1+(i>>3));
+    n.append(cell);
+  });
+}
+function line(id,key,at){
+  const n=el(id);
+  n.replaceChildren();
+  demo.frames.forEach((f,i)=>{
+    const span=document.createElement('span');
+    span.className=i===at?'here':i>at?'later':'';
+    span.textContent=f[key].bit;
+    n.append(span);
+  });
+}
+function render(){
+  if(!demo)return;
+  const d=copy[lang],n=demo.frames.length,i=Number(el('step').value)-1;
+  const {a,b,q}=demo.frames[i];
+  show('bits','@'+demo.bits);
+  show('prep',demo.prep);
+  show('route',q+' → '+moves.slice(16*Number(q),16*Number(q)+16).replaceAll('.','·'));
+  show('word',q+' → '+words[Number(q)]);
+  grid('left',a.view,59,d.leftProbe+' '+a.bit);
+  grid('right',b.view,21,d.rightProbe+' '+b.bit);
+  show('lb',a.bit);show('rb',b.bit);
+  line('stoneOut','a',i);line('rainOut','b',i);
+  el('prev').disabled=i===0;el('next').disabled=i===n-1;
+  show('which',(i+1)+' / '+n);
+  const x=pair(a.next,askStone),y=pair(b.next,askRain);
+  const hits=demo.frames.filter(f=>f.a.bit===f.b.bit).length;
+  const ok=hits===n && x===y;
+  el('result').classList.toggle('bad',!ok);
+  show('agree',ok?hits+' / '+n+' '+d.yes:(n-hits)+' / '+n+' '+d.no);
+  show('save',d.save+' '+(i+1)+' →');
+  show('again',x===y?'@'+x:'@'+x+' ≠ @'+y);
+}
+function refresh(){
+  const qs=el('questions').value,valid=/^[01]{1,48}$/.test(qs);
+  el('questions').setAttribute('aria-invalid',String(!valid));
+  el('warning').hidden=valid;
+  document.querySelectorAll('[data-start]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.start===before)));
+  for(const sel of ['.cards','.legend','.stepper','#result','.lift'])document.querySelector(sel).hidden=!valid;
+  if(!valid){demo=null;return;}
+  demo=trace(before,qs);
+  el('step').max=qs.length;
+  el('step').value=1;
+  render();
+}
+document.querySelectorAll('[data-start]').forEach(n=>n.onclick=()=>{before=n.dataset.start;refresh()});
+el('lang').onclick=()=>{lang=lang==='cs'?'en':'cs';translate();render()};
+el('questions').oninput=refresh;
+el('step').oninput=render;
+el('prev').onclick=()=>{el('step').stepDown();render()};
+el('next').onclick=()=>{el('step').stepUp();render()};
+translate();refresh();
+</script>
+</body>
+</html>

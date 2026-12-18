@@ -1,0 +1,50 @@
+{
+  "queries": 32,
+  "fresh": 24,
+  "fields": 736,
+  "sent": 156,
+  "returned": 17664,
+  "examples": [
+    [
+      "60bd32",
+      "BBFFBBFB",
+      "0010000"
+    ],
+    [
+      "50bd32",
+      "BBFFBBFB",
+      "0111011"
+    ],
+    [
+      "a00032",
+      "BBFFBBFB",
+      "0101011"
+    ],
+    [
+      "31ba32",
+      "BBFFBBFB",
+      "0011001"
+    ],
+    [
+      "00392a",
+      "BBFBFBFB",
+      "1010101"
+    ],
+    [
+      "0039aa",
+      "FBFBFBFB",
+      "0101010"
+    ],
+    [
+      "00b557",
+      "BFBFBFFF",
+      "0101011"
+    ],
+    [
+      "00b5d7",
+      "FFBFBFFF",
+      "1010101"
+    ]
+  ],
+  "sha": "70f926c7e67cbbe18859e3b1db855b77bcca6f9013968c0b6520fefa9f2dacd2"
+}

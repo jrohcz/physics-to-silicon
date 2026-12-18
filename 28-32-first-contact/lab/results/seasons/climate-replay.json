@@ -1,0 +1,47 @@
+{
+  "qualification": {
+    "observations": 160,
+    "bytes": 1264,
+    "sha": "5c1075ef196174ca882355a20acc88fcdb1ef91862ed8d4af11a3de7ec76b7be"
+  },
+  "00": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "679c665cf5bcf1e0cbc92ae5e73fbd2a952b13a9538a269d54b7a8748d1425bc"
+  },
+  "01": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "b587fe0188710c76ae26b0cd1c14d35929c9ba7389c465e8fce52e30367ed3e8"
+  },
+  "02": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "1cff8372ac22eee24274de90ea7d5501a05e4e407ddc0e39726be46d964d511b"
+  },
+  "03": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "27fc4416745eab0174f1932951e5660030be5246bd8651e3affd6bbb0941ce17"
+  },
+  "04": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "1a5fe6e533a2dae131d33fb11efb074f1f3fb9acd9cb0b603cc12955dd728b87"
+  },
+  "05": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "8add5e0e29d1012d2e32e0d51c5449ec94d019890c7a09504006e5cdf4eb9ea8"
+  },
+  "06": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "6c33e7c5296326465df15939a3d8c349401ec55d21ccccce6dc7075113419c76"
+  },
+  "07": {
+    "observations": 1920,
+    "bytes": 8304,
+    "sha": "8a90d451a30f873981263b1a2e4b39a467a240861c25c59355eb6df47b4f6fdc"
+  }
+}

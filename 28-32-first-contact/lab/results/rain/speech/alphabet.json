@@ -1,0 +1,205 @@
+{
+  "full": 65536,
+  "full_sha": "3da3a0160304e5fa20c7e37239cebebe33b8330bc2c29110353bac95ce145662",
+  "extra": 8086,
+  "distinct": 485,
+  "sizes": [
+    [
+      3,
+      1029
+    ],
+    [
+      4,
+      2335
+    ],
+    [
+      5,
+      2661
+    ],
+    [
+      6,
+      893
+    ],
+    [
+      7,
+      798
+    ],
+    [
+      8,
+      249
+    ],
+    [
+      9,
+      105
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      5
+    ]
+  ],
+  "tested": 962854,
+  "phases": [
+    "a6f4",
+    "a6f5",
+    "a6f6",
+    "a6f7",
+    "a6f8"
+  ],
+  "laws": [
+    4,
+    5
+  ],
+  "solutions": [
+    {
+      "phases": [
+        "a6f4"
+      ],
+      "law": 4,
+      "states": 5,
+      "words": [
+        "B",
+        "BBFBBFF"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f4"
+      ],
+      "law": 4,
+      "states": 5,
+      "words": [
+        "B",
+        "FFBBBBFBBFF"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f4"
+      ],
+      "law": 5,
+      "states": 5,
+      "words": [
+        "BBFBBFF",
+        "B"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f4"
+      ],
+      "law": 5,
+      "states": 5,
+      "words": [
+        "FFBBBBFBBFF",
+        "B"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f5"
+      ],
+      "law": 4,
+      "states": 4,
+      "words": [
+        "B",
+        "BFF"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f5"
+      ],
+      "law": 4,
+      "states": 4,
+      "words": [
+        "B",
+        "FFBBBFF"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f5"
+      ],
+      "law": 5,
+      "states": 4,
+      "words": [
+        "BFF",
+        "B"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f5"
+      ],
+      "law": 5,
+      "states": 4,
+      "words": [
+        "FFBBBFF",
+        "B"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f6",
+        "a6f7"
+      ],
+      "law": 4,
+      "states": 4,
+      "words": [
+        "B",
+        "FFBBBFFFBBBFF"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f6",
+        "a6f7"
+      ],
+      "law": 5,
+      "states": 4,
+      "words": [
+        "FFBBBFFFBBBFF",
+        "B"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f8"
+      ],
+      "law": 4,
+      "states": 7,
+      "words": [
+        "B",
+        "FBBBFFBBBFF"
+      ],
+      "equal_length": null
+    },
+    {
+      "phases": [
+        "a6f8"
+      ],
+      "law": 5,
+      "states": 7,
+      "words": [
+        "FBBBFFBBBFF",
+        "B"
+      ],
+      "equal_length": null
+    }
+  ],
+  "same_length": 0
+}

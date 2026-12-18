@@ -1,0 +1,42 @@
+{
+  "index": 14,
+  "sign": 0,
+  "founder": 12,
+  "question": 108,
+  "reader": 44,
+  "train": 47,
+  "profiles": [
+    14,
+    1,
+    9
+  ],
+  "complement": 1,
+  "exact_reader": 1,
+  "experiment": [
+    62,
+    62,
+    64,
+    32
+  ],
+  "repeat": [
+    33,
+    32,
+    0,
+    32
+  ],
+  "from_shore": [
+    1249,
+    10,
+    1264
+  ],
+  "from_sky": [
+    1853,
+    14,
+    1896
+  ],
+  "min_margin": 38,
+  "max_delay_us": 290,
+  "min_lead_us": 599743,
+  "joules": 11676.0346,
+  "seconds": 2275.301613
+}

@@ -1,0 +1,1158 @@
+{
+  "digest": "6ad90d26c6de704dba46d055367757ed176b7f89b0ece65b86eabff4eb04abd6",
+  "pilot": {
+    "block": "qualification",
+    "records": [
+      {
+        "mode": "regular",
+        "k": 20,
+        "score": 19,
+        "correct": 5,
+        "period": 128,
+        "exact_period": false,
+        "futures": 17,
+        "winner": [
+          5,
+          0
+        ]
+      },
+      {
+        "mode": "shuffled",
+        "k": 20,
+        "score": 14,
+        "correct": 12,
+        "period": 96,
+        "exact_period": null,
+        "futures": 13,
+        "winner": [
+          8,
+          43
+        ]
+      }
+    ]
+  },
+  "counts": [
+    {
+      "k": 20,
+      "regular": 931,
+      "shuffled": 926,
+      "periods": 0,
+      "agree": 0,
+      "control_agree": 0
+    },
+    {
+      "k": 40,
+      "regular": 1082,
+      "shuffled": 939,
+      "periods": 1,
+      "agree": 1,
+      "control_agree": 1
+    },
+    {
+      "k": 60,
+      "regular": 1311,
+      "shuffled": 992,
+      "periods": 2,
+      "agree": 2,
+      "control_agree": 2
+    },
+    {
+      "k": 120,
+      "regular": 1770,
+      "shuffled": 935,
+      "periods": 7,
+      "agree": 7,
+      "control_agree": 4
+    },
+    {
+      "k": 240,
+      "regular": 1920,
+      "shuffled": 967,
+      "periods": 8,
+      "agree": 8,
+      "control_agree": 6
+    }
+  ],
+  "records": [
+    {
+      "block": "00",
+      "records": [
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 19,
+          "correct": 118,
+          "period": 128,
+          "exact_period": false,
+          "futures": 159,
+          "winner": [
+            5,
+            0
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 38,
+          "correct": 143,
+          "period": 96,
+          "exact_period": false,
+          "futures": 13,
+          "winner": [
+            37,
+            0
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 57,
+          "correct": 143,
+          "period": 96,
+          "exact_period": false,
+          "futures": 4,
+          "winner": [
+            37,
+            0
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 117,
+          "correct": 240,
+          "period": 36,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            37,
+            36
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 236,
+          "correct": 240,
+          "period": 36,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            37,
+            36
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 14,
+          "correct": 110,
+          "period": 128,
+          "exact_period": null,
+          "futures": 393,
+          "winner": [
+            0,
+            3
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 29,
+          "correct": 102,
+          "period": 128,
+          "exact_period": null,
+          "futures": 69,
+          "winner": [
+            4,
+            3
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 42,
+          "correct": 138,
+          "period": 96,
+          "exact_period": null,
+          "futures": 7,
+          "winner": [
+            36,
+            13
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 74,
+          "correct": 120,
+          "period": 60,
+          "exact_period": null,
+          "futures": 8,
+          "winner": [
+            32,
+            230
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 145,
+          "correct": 120,
+          "period": 60,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            32,
+            230
+          ]
+        }
+      ]
+    },
+    {
+      "block": "01",
+      "records": [
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 19,
+          "correct": 124,
+          "period": 64,
+          "exact_period": false,
+          "futures": 24,
+          "winner": [
+            66,
+            4
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 37,
+          "correct": 120,
+          "period": 64,
+          "exact_period": false,
+          "futures": 3,
+          "winner": [
+            66,
+            14
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 54,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            66,
+            34
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 113,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            66,
+            34
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 231,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            66,
+            34
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 14,
+          "correct": 122,
+          "period": 96,
+          "exact_period": null,
+          "futures": 94,
+          "winner": [
+            40,
+            4
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 28,
+          "correct": 126,
+          "period": 60,
+          "exact_period": null,
+          "futures": 4,
+          "winner": [
+            226,
+            40
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 39,
+          "correct": 124,
+          "period": 16,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            67,
+            69
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 76,
+          "correct": 118,
+          "period": 96,
+          "exact_period": null,
+          "futures": 3,
+          "winner": [
+            46,
+            11
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 150,
+          "correct": 112,
+          "period": 24,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            66,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "block": "02",
+      "records": [
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 14,
+          "correct": 118,
+          "period": 128,
+          "exact_period": null,
+          "futures": 456,
+          "winner": [
+            0,
+            4
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 27,
+          "correct": 118,
+          "period": 128,
+          "exact_period": null,
+          "futures": 68,
+          "winner": [
+            14,
+            3
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 39,
+          "correct": 102,
+          "period": 96,
+          "exact_period": null,
+          "futures": 15,
+          "winner": [
+            14,
+            39
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 72,
+          "correct": 101,
+          "period": 96,
+          "exact_period": null,
+          "futures": 4,
+          "winner": [
+            15,
+            39
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 143,
+          "correct": 101,
+          "period": 96,
+          "exact_period": null,
+          "futures": 4,
+          "winner": [
+            1,
+            40
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 20,
+          "correct": 149,
+          "period": 128,
+          "exact_period": false,
+          "futures": 157,
+          "winner": [
+            9,
+            4
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 39,
+          "correct": 149,
+          "period": 128,
+          "exact_period": false,
+          "futures": 20,
+          "winner": [
+            9,
+            4
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 58,
+          "correct": 152,
+          "period": 128,
+          "exact_period": false,
+          "futures": 6,
+          "winner": [
+            9,
+            14
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 115,
+          "correct": 240,
+          "period": 48,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            17,
+            34
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 228,
+          "correct": 240,
+          "period": 48,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            17,
+            34
+          ]
+        }
+      ]
+    },
+    {
+      "block": "03",
+      "records": [
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 16,
+          "correct": 109,
+          "period": 96,
+          "exact_period": null,
+          "futures": 15,
+          "winner": [
+            13,
+            42
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 28,
+          "correct": 118,
+          "period": 64,
+          "exact_period": null,
+          "futures": 7,
+          "winner": [
+            67,
+            0
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 42,
+          "correct": 128,
+          "period": 50,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            232,
+            228
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 75,
+          "correct": 114,
+          "period": 24,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            67,
+            36
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 144,
+          "correct": 124,
+          "period": 96,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            59,
+            47
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 20,
+          "correct": 118,
+          "period": 128,
+          "exact_period": false,
+          "futures": 151,
+          "winner": [
+            4,
+            3
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 40,
+          "correct": 144,
+          "period": 96,
+          "exact_period": false,
+          "futures": 7,
+          "winner": [
+            36,
+            3
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 59,
+          "correct": 144,
+          "period": 96,
+          "exact_period": false,
+          "futures": 2,
+          "winner": [
+            36,
+            13
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 115,
+          "correct": 240,
+          "period": 36,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            36,
+            33
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 228,
+          "correct": 240,
+          "period": 36,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            36,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "block": "04",
+      "records": [
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 19,
+          "correct": 74,
+          "period": 128,
+          "exact_period": false,
+          "futures": 1245,
+          "winner": [
+            0,
+            5
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 39,
+          "correct": 71,
+          "period": 128,
+          "exact_period": false,
+          "futures": 54,
+          "winner": [
+            7,
+            5
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 59,
+          "correct": 110,
+          "period": 160,
+          "exact_period": false,
+          "futures": 3,
+          "winner": [
+            345,
+            15
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 116,
+          "correct": 240,
+          "period": 60,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            345,
+            35
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 233,
+          "correct": 240,
+          "period": 60,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            345,
+            35
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 16,
+          "correct": 124,
+          "period": 72,
+          "exact_period": null,
+          "futures": 16,
+          "winner": [
+            42,
+            42
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 28,
+          "correct": 124,
+          "period": 72,
+          "exact_period": null,
+          "futures": 10,
+          "winner": [
+            42,
+            42
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 39,
+          "correct": 128,
+          "period": 60,
+          "exact_period": null,
+          "futures": 41,
+          "winner": [
+            36,
+            224
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 74,
+          "correct": 119,
+          "period": 112,
+          "exact_period": null,
+          "futures": 32,
+          "winner": [
+            3,
+            129
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 145,
+          "correct": 132,
+          "period": 60,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            37,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "block": "05",
+      "records": [
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 16,
+          "correct": 107,
+          "period": 128,
+          "exact_period": null,
+          "futures": 129,
+          "winner": [
+            3,
+            5
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 28,
+          "correct": 107,
+          "period": 128,
+          "exact_period": null,
+          "futures": 244,
+          "winner": [
+            3,
+            5
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 44,
+          "correct": 114,
+          "period": 128,
+          "exact_period": null,
+          "futures": 15,
+          "winner": [
+            21,
+            15
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 86,
+          "correct": 122,
+          "period": 36,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            39,
+            33
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 155,
+          "correct": 120,
+          "period": 80,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            3,
+            227
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 20,
+          "correct": 139,
+          "period": 96,
+          "exact_period": false,
+          "futures": 7,
+          "winner": [
+            65,
+            43
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 39,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            69,
+            37
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 59,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            69,
+            37
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 119,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            69,
+            37
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 235,
+          "correct": 240,
+          "period": 24,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            69,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "block": "06",
+      "records": [
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 14,
+          "correct": 122,
+          "period": 128,
+          "exact_period": null,
+          "futures": 177,
+          "winner": [
+            4,
+            0
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 28,
+          "correct": 116,
+          "period": 96,
+          "exact_period": null,
+          "futures": 11,
+          "winner": [
+            20,
+            42
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 39,
+          "correct": 116,
+          "period": 96,
+          "exact_period": null,
+          "futures": 30,
+          "winner": [
+            20,
+            42
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 77,
+          "correct": 117,
+          "period": 32,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            53,
+            66
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 144,
+          "correct": 134,
+          "period": 64,
+          "exact_period": null,
+          "futures": 2,
+          "winner": [
+            2,
+            20
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 18,
+          "correct": 70,
+          "period": 128,
+          "exact_period": false,
+          "futures": 4564,
+          "winner": [
+            0,
+            2
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 36,
+          "correct": 70,
+          "period": 128,
+          "exact_period": false,
+          "futures": 90,
+          "winner": [
+            0,
+            2
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 56,
+          "correct": 130,
+          "period": 160,
+          "exact_period": false,
+          "futures": 10,
+          "winner": [
+            348,
+            2
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 113,
+          "correct": 90,
+          "period": 160,
+          "exact_period": false,
+          "futures": 2,
+          "winner": [
+            348,
+            12
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 221,
+          "correct": 240,
+          "period": 60,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            348,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "block": "07",
+      "records": [
+        {
+          "mode": "regular",
+          "k": 20,
+          "score": 19,
+          "correct": 139,
+          "period": 128,
+          "exact_period": false,
+          "futures": 125,
+          "winner": [
+            5,
+            4
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 40,
+          "score": 39,
+          "correct": 145,
+          "period": 128,
+          "exact_period": false,
+          "futures": 10,
+          "winner": [
+            23,
+            4
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 60,
+          "score": 58,
+          "correct": 152,
+          "period": 128,
+          "exact_period": false,
+          "futures": 3,
+          "winner": [
+            23,
+            14
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 120,
+          "score": 114,
+          "correct": 240,
+          "period": 48,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            23,
+            34
+          ]
+        },
+        {
+          "mode": "regular",
+          "k": 240,
+          "score": 231,
+          "correct": 240,
+          "period": 48,
+          "exact_period": true,
+          "futures": 1,
+          "winner": [
+            23,
+            34
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 20,
+          "score": 13,
+          "correct": 114,
+          "period": 96,
+          "exact_period": null,
+          "futures": 98,
+          "winner": [
+            12,
+            43
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 40,
+          "score": 26,
+          "correct": 128,
+          "period": 24,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            32,
+            67
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 60,
+          "score": 39,
+          "correct": 142,
+          "period": 72,
+          "exact_period": null,
+          "futures": 28,
+          "winner": [
+            32,
+            43
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 120,
+          "score": 78,
+          "correct": 124,
+          "period": 60,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            44,
+            233
+          ]
+        },
+        {
+          "mode": "shuffled",
+          "k": 240,
+          "score": 147,
+          "correct": 124,
+          "period": 60,
+          "exact_period": null,
+          "futures": 1,
+          "winner": [
+            44,
+            233
+          ]
+        }
+      ]
+    }
+  ]
+}

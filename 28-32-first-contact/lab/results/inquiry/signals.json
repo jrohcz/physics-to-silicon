@@ -1,0 +1,395 @@
+{
+  "result": {
+    "experiment": {
+      "first": 549,
+      "second": 539,
+      "better_one": 557,
+      "both": 956,
+      "measured": 956,
+      "actual_differences": 960,
+      "shifted_active": 458,
+      "shifted_sleep": 14
+    },
+    "repeat": {
+      "first": 540,
+      "second": 543,
+      "better_one": 550,
+      "both": 553,
+      "measured": 521,
+      "actual_differences": 0,
+      "shifted_active": 22,
+      "shifted_sleep": 13
+    }
+  },
+  "post_hoc": true,
+  "records": [
+    {
+      "index": 0,
+      "experiment": {
+        "first": 32,
+        "second": 36,
+        "better_one": 36,
+        "both": 54,
+        "measured": 54,
+        "actual_differences": 48,
+        "shifted_active": 22,
+        "shifted_sleep": 0
+      },
+      "repeat": {
+        "first": 33,
+        "second": 32,
+        "better_one": 33,
+        "both": 33,
+        "measured": 31,
+        "actual_differences": 0,
+        "shifted_active": 0,
+        "shifted_sleep": 1
+      }
+    },
+    {
+      "index": 1,
+      "experiment": {
+        "first": 34,
+        "second": 33,
+        "better_one": 34,
+        "both": 59,
+        "measured": 59,
+        "actual_differences": 64,
+        "shifted_active": 29,
+        "shifted_sleep": 2
+      },
+      "repeat": {
+        "first": 34,
+        "second": 33,
+        "better_one": 34,
+        "both": 34,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 2,
+      "experiment": {
+        "first": 35,
+        "second": 32,
+        "better_one": 35,
+        "both": 61,
+        "measured": 61,
+        "actual_differences": 64,
+        "shifted_active": 30,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 33,
+        "second": 34,
+        "better_one": 34,
+        "both": 34,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 3,
+      "experiment": {
+        "first": 33,
+        "second": 34,
+        "better_one": 34,
+        "both": 63,
+        "measured": 63,
+        "actual_differences": 64,
+        "shifted_active": 32,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 33,
+        "second": 32,
+        "better_one": 33,
+        "both": 33,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 4,
+      "experiment": {
+        "first": 34,
+        "second": 32,
+        "better_one": 34,
+        "both": 54,
+        "measured": 54,
+        "actual_differences": 48,
+        "shifted_active": 23,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 33,
+        "second": 33,
+        "better_one": 33,
+        "both": 33,
+        "measured": 32,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 1
+      }
+    },
+    {
+      "index": 5,
+      "experiment": {
+        "first": 32,
+        "second": 33,
+        "better_one": 33,
+        "both": 63,
+        "measured": 63,
+        "actual_differences": 64,
+        "shifted_active": 31,
+        "shifted_sleep": 0
+      },
+      "repeat": {
+        "first": 33,
+        "second": 34,
+        "better_one": 34,
+        "both": 34,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 2,
+        "shifted_sleep": 1
+      }
+    },
+    {
+      "index": 6,
+      "experiment": {
+        "first": 34,
+        "second": 33,
+        "better_one": 34,
+        "both": 61,
+        "measured": 61,
+        "actual_differences": 64,
+        "shifted_active": 30,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 39,
+        "second": 38,
+        "better_one": 39,
+        "both": 39,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 7,
+      "experiment": {
+        "first": 33,
+        "second": 34,
+        "better_one": 34,
+        "both": 61,
+        "measured": 61,
+        "actual_differences": 64,
+        "shifted_active": 31,
+        "shifted_sleep": 2
+      },
+      "repeat": {
+        "first": 32,
+        "second": 35,
+        "better_one": 35,
+        "both": 35,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 4,
+        "shifted_sleep": 3
+      }
+    },
+    {
+      "index": 8,
+      "experiment": {
+        "first": 37,
+        "second": 35,
+        "better_one": 37,
+        "both": 62,
+        "measured": 62,
+        "actual_differences": 64,
+        "shifted_active": 30,
+        "shifted_sleep": 0
+      },
+      "repeat": {
+        "first": 33,
+        "second": 33,
+        "better_one": 33,
+        "both": 34,
+        "measured": 30,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 3
+      }
+    },
+    {
+      "index": 9,
+      "experiment": {
+        "first": 36,
+        "second": 36,
+        "better_one": 36,
+        "both": 52,
+        "measured": 52,
+        "actual_differences": 48,
+        "shifted_active": 21,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 33,
+        "second": 32,
+        "better_one": 33,
+        "both": 35,
+        "measured": 35,
+        "actual_differences": 0,
+        "shifted_active": 3,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 10,
+      "experiment": {
+        "first": 36,
+        "second": 37,
+        "better_one": 37,
+        "both": 63,
+        "measured": 63,
+        "actual_differences": 64,
+        "shifted_active": 32,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 35,
+        "second": 35,
+        "better_one": 35,
+        "both": 35,
+        "measured": 32,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 1
+      }
+    },
+    {
+      "index": 11,
+      "experiment": {
+        "first": 37,
+        "second": 32,
+        "better_one": 37,
+        "both": 55,
+        "measured": 55,
+        "actual_differences": 48,
+        "shifted_active": 25,
+        "shifted_sleep": 2
+      },
+      "repeat": {
+        "first": 33,
+        "second": 35,
+        "better_one": 35,
+        "both": 35,
+        "measured": 32,
+        "actual_differences": 0,
+        "shifted_active": 2,
+        "shifted_sleep": 2
+      }
+    },
+    {
+      "index": 12,
+      "experiment": {
+        "first": 34,
+        "second": 33,
+        "better_one": 34,
+        "both": 61,
+        "measured": 61,
+        "actual_differences": 64,
+        "shifted_active": 30,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 38,
+        "second": 37,
+        "better_one": 38,
+        "both": 38,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 13,
+      "experiment": {
+        "first": 34,
+        "second": 32,
+        "better_one": 34,
+        "both": 62,
+        "measured": 62,
+        "actual_differences": 64,
+        "shifted_active": 31,
+        "shifted_sleep": 1
+      },
+      "repeat": {
+        "first": 32,
+        "second": 34,
+        "better_one": 34,
+        "both": 34,
+        "measured": 32,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 1
+      }
+    },
+    {
+      "index": 14,
+      "experiment": {
+        "first": 35,
+        "second": 35,
+        "better_one": 35,
+        "both": 62,
+        "measured": 62,
+        "actual_differences": 64,
+        "shifted_active": 30,
+        "shifted_sleep": 0
+      },
+      "repeat": {
+        "first": 34,
+        "second": 33,
+        "better_one": 34,
+        "both": 34,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    },
+    {
+      "index": 15,
+      "experiment": {
+        "first": 33,
+        "second": 32,
+        "better_one": 33,
+        "both": 63,
+        "measured": 63,
+        "actual_differences": 64,
+        "shifted_active": 31,
+        "shifted_sleep": 0
+      },
+      "repeat": {
+        "first": 32,
+        "second": 33,
+        "better_one": 33,
+        "both": 33,
+        "measured": 33,
+        "actual_differences": 0,
+        "shifted_active": 1,
+        "shifted_sleep": 0
+      }
+    }
+  ]
+}

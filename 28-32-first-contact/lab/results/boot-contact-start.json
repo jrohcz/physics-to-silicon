@@ -1,0 +1,70 @@
+{
+  "utc": "2026-12-17T18:36:41.001+00:00",
+  "before": {
+    "magic": 674365441,
+    "key": 3514464072,
+    "cpuid": 198313,
+    "leaf6": 119,
+    "bsp": 0,
+    "smt_shift": 1,
+    "smt": 2,
+    "package_threads": 4,
+    "apic": 4276095232,
+    "tsc_mhz": 2900,
+    "esu": 16,
+    "local_dts": 2284781568,
+    "package_dts": 2284650496,
+    "launch": 0,
+    "online": 1,
+    "remote_id": 2,
+    "topology": 2,
+    "boot_dts": 2284257280,
+    "remote6": 119,
+    "skew_lo": 4294967238,
+    "skew_hi": 4294967295,
+    "roundtrip_cycles": 384,
+    "job": 835935211,
+    "kind": 2,
+    "flags": 0,
+    "dual": 0,
+    "n": 49152,
+    "n2": 0,
+    "cut": 0,
+    "cut2": 0,
+    "late": 0,
+    "late2": 0,
+    "elapsed_lo": 4063401688,
+    "elapsed_hi": 165,
+    "sent": 16,
+    "returned": 16,
+    "min_margin": 25,
+    "nap": 1,
+    "nap2": 1,
+    "skew": -58,
+    "elapsed": 245.770002
+  },
+  "previous": "coast",
+  "previous_sha": "6e9d34508e922a3bc3b940a585d325d82bec147834e21b7b49bcfe01f2df99a8",
+  "next": "contact",
+  "sha": "dc08b15d618a649d6b4a22940ae0764e94e2ad3d1e7b489723bc72f3ee5ba0f9",
+  "actions": [
+    [
+      "ChangeBootOrder",
+      [
+        "0"
+      ]
+    ],
+    [
+      "SetBootConfigRole",
+      [
+        "0"
+      ]
+    ],
+    [
+      "RequestPowerStateChange",
+      [
+        "0"
+      ]
+    ]
+  ]
+}
